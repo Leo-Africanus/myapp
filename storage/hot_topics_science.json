@@ -4,8 +4,8 @@
         "author": "Courtly-Chris",
         "title": "Astronomers Detect Evidence of Vast Tunnels Beneath The Surface of The Moon",
         "content": "",
-        "upvotes": 7364,
-        "comments": 855,
+        "upvotes": 16632,
+        "comments": 1354,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/ulO7Dz9Yhr1wjHHAXiw_5Pr6eTMPnZshCL5YrZ5DUQk.png?auto=webp&amp;s=fe2e5ab7503de636eb5ec14aa42e96d2616c3514"
@@ -17,8 +17,8 @@
         "author": "mvea",
         "title": "Putting regular strain on your bones may help you live longer, as a study found that squeezing the shin bones of mice for 3 minutes twice a week for 4 months improved their memory, immunity and blood sugar control, adding about 80 days (9.4%) to median lifespan and up to 15.4% to maximum lifespan.",
         "content": "",
-        "upvotes": 1861,
-        "comments": 189,
+        "upvotes": 6621,
+        "comments": 497,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/itT_ZP1NQ5B4LrSshoyZ8yTt4iyX_saD3VMxnPH7U1I.jpeg?auto=webp&amp;s=0f73c876b5a6419370b2d8b3adc07445ad65b4fb"
@@ -26,12 +26,25 @@
         "permalink": "/r/science/comments/1y7w9xc/putting_regular_strain_on_your_bones_may_help_you/"
     },
     {
+        "id": "1y837qn",
+        "author": "Phylogenix",
+        "title": "An MIT study estimates that draining just 15% of the world's peatlands has contributed 2.7% of human-caused global warming since the Industrial Revolution. Even without further drainage, existing drained peatlands could nearly double their cumulative warming impact by 2100.",
+        "content": "",
+        "upvotes": 900,
+        "comments": 13,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/YKsfjaIIBtuCg6A3ZmynYXMMFE5gq0vR87EVfWKXwrg.png?auto=webp&amp;s=0f4cf2c2ed81eb5fb03ebfb4b7428d6e99afb834"
+        },
+        "permalink": "/r/science/comments/1y837qn/an_mit_study_estimates_that_draining_just_15_of/"
+    },
+    {
         "id": "1y7txah",
         "author": "Clandam414",
         "title": "Life-saving cancer drug is now being produced inside a living plant",
         "content": "",
-        "upvotes": 494,
-        "comments": 24,
+        "upvotes": 1276,
+        "comments": 42,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/r4SSNQ8J3hKRfD71Nj2h-0DJ1ZZvnsDIDtMZAxXcz5M.jpeg?auto=webp&amp;s=ac33202bcc94e2cc14c0ca09077ab8880d7c3232"
@@ -39,25 +52,25 @@
         "permalink": "/r/science/comments/1y7txah/lifesaving_cancer_drug_is_now_being_produced/"
     },
     {
-        "id": "1y7klwd",
-        "author": "mvea",
-        "title": "Dysfunctional family patterns linked to adolescent depressive symptoms: Adolescents who experience emotional abuse face an elevated risk of developing depressive symptoms - verbal hostility and manipulation at home relate to later mental health challenges.",
+        "id": "1y81toq",
+        "author": "Neither-Remote-3419",
+        "title": "Vulnerable AI users may face risks from sycophantic or reinforcing AI behavior.",
         "content": "",
-        "upvotes": 1445,
-        "comments": 64,
+        "upvotes": 217,
+        "comments": 24,
         "media": {
             "type": "image",
-            "url": "https://external-preview.redd.it/TTxaVQi7E87UWbkbZ67AdEqIRifitsMdQNq_5xMNMZM.jpeg?auto=webp&amp;s=279c1fa239c5d477dd903b46b853361b9a64051c"
+            "url": "https://external-preview.redd.it/WsSN4iqhIRG4_9D8N_gHzOz4Mtzl6zdhbarPfuH16Hk.png?auto=webp&amp;s=bdcabfa7ae8646a67b3b9639ea7d3891255feaec"
         },
-        "permalink": "/r/science/comments/1y7klwd/dysfunctional_family_patterns_linked_to/"
+        "permalink": "/r/science/comments/1y81toq/vulnerable_ai_users_may_face_risks_from/"
     },
     {
         "id": "1y7q13c",
         "author": "sr_local",
         "title": "A 30-year study with 2,808 participants links rising fasting blood sugar from early adulthood (18 to 30Y) to poorer memory, processing speed and executive function in middle age (55Y), even without diabetes",
         "content": "",
-        "upvotes": 647,
-        "comments": 28,
+        "upvotes": 1043,
+        "comments": 35,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/NtCAzyADqga6g2ytIEEZXvBudHvjwtZipuvLgiRwLOc.jpeg?auto=webp&amp;s=ae73aa425fef497db395d35c062f8fb6e25a5ef7"
@@ -65,12 +78,38 @@
         "permalink": "/r/science/comments/1y7q13c/a_30year_study_with_2808_participants_links/"
     },
     {
+        "id": "1y7klwd",
+        "author": "mvea",
+        "title": "Dysfunctional family patterns linked to adolescent depressive symptoms: Adolescents who experience emotional abuse face an elevated risk of developing depressive symptoms - verbal hostility and manipulation at home relate to later mental health challenges.",
+        "content": "",
+        "upvotes": 1760,
+        "comments": 75,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/TTxaVQi7E87UWbkbZ67AdEqIRifitsMdQNq_5xMNMZM.jpeg?auto=webp&amp;s=279c1fa239c5d477dd903b46b853361b9a64051c"
+        },
+        "permalink": "/r/science/comments/1y7klwd/dysfunctional_family_patterns_linked_to/"
+    },
+    {
+        "id": "1y803sn",
+        "author": "Hrmbee",
+        "title": "Hidden caves beneath the Nullarbor revealed by subtle surface trenches | Subdued surface expression of deep cave collapse",
+        "content": "",
+        "upvotes": 200,
+        "comments": 2,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/rj0x9oWl0y6u4gVnjOCLlBj4gVoUGIjtNRnDJENQg_g.jpeg?auto=webp&amp;s=30017113cdadabaf0df3d5a7aa91c552f3577d07"
+        },
+        "permalink": "/r/science/comments/1y803sn/hidden_caves_beneath_the_nullarbor_revealed_by/"
+    },
+    {
         "id": "1y7jp9e",
         "author": "mvea",
         "title": "Single people who become more satisfied with their sex lives tend to want a romantic partner a little less, but having sex more often doesn't seem to change how much they want one, and single women want a partner less than single men, a 14-year study of 3,599 never-married German adults found.",
         "content": "",
-        "upvotes": 1383,
-        "comments": 109,
+        "upvotes": 1805,
+        "comments": 135,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/Or_v-zMmEYK9SX-dM4fRGzlpqK7C7w57FKexzu4Rl3c.jpeg?auto=webp&amp;s=2440220e175c64ce2c7ffd90624f0d2f97342367"
@@ -82,8 +121,8 @@
         "author": "Wagamaga",
         "title": "What is science. Even scientists can't agree. A new study found that scientists have surprisingly different ideas about what science is, with varying views on its role in uncovering truth and creativity.",
         "content": "",
-        "upvotes": 194,
-        "comments": 197,
+        "upvotes": 279,
+        "comments": 229,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/rXvXKtjM6okAy2-u_U6NRntavKASF7kQL_2H5Ee1SGI.jpeg?auto=webp&amp;s=92807e43bd733fe9e264377d20db9b1d9236e863"
@@ -91,11 +130,21 @@
         "permalink": "/r/science/comments/1y7re4a/what_is_science_even_scientists_cant_agree_a_new/"
     },
     {
+        "id": "1y86ob7",
+        "author": "chilladipa",
+        "title": "Elevated G-CSF concentrations promote both neutrophilic and type 2 inflammation to drive lung pathology during asthma exacerbations | Science Translational Medicine",
+        "content": "",
+        "upvotes": 11,
+        "comments": 1,
+        "media": null,
+        "permalink": "/r/science/comments/1y86ob7/elevated_gcsf_concentrations_promote_both/"
+    },
+    {
         "id": "1y735n9",
         "author": "Phylogenix",
         "title": "A study of kidney and bladder stones from 13 patients detected microplastics in 100% of samples, each containing multiple plastic polymers. Researchers suggest microplastics may contribute to urinary stone formation or become trapped during crystallization.",
         "content": "",
-        "upvotes": 3709,
+        "upvotes": 3928,
         "comments": 75,
         "media": null,
         "permalink": "/r/science/comments/1y735n9/a_study_of_kidney_and_bladder_stones_from_13/"
@@ -105,8 +154,8 @@
         "author": "mvea",
         "title": "Babies exposed before birth to neonicotinoid insecticides, the most widely used bug sprays in the world, found in their umbilical cord blood, scored lower on some thinking skills at age 9, including processing speed, reasoning and overall IQ, in a study of 200 children in Japan followed for 9 years.",
         "content": "",
-        "upvotes": 3389,
-        "comments": 81,
+        "upvotes": 3708,
+        "comments": 88,
         "media": null,
         "permalink": "/r/science/comments/1y73iu0/babies_exposed_before_birth_to_neonicotinoid/"
     },
@@ -115,8 +164,8 @@
         "author": "Wagamaga",
         "title": "New research using Sentinel-1 satellite radar which mapped land subsidence across 20 African coastal cities, has found that sinking land and rising seas could put over 7 million people, 1 million buildings, and roughly $180 billion (\u00a3137 billion) in assets at flood risk by 2050.",
         "content": "",
-        "upvotes": 108,
-        "comments": 5,
+        "upvotes": 122,
+        "comments": 6,
         "media": null,
         "permalink": "/r/science/comments/1y7lsq3/new_research_using_sentinel1_satellite_radar/"
     },
@@ -125,8 +174,8 @@
         "author": "ErikaMai",
         "title": "Even mild ADHD symptoms in adolescence are linked to later antisocial and criminal behavior, twin study finds",
         "content": "",
-        "upvotes": 1556,
-        "comments": 112,
+        "upvotes": 1710,
+        "comments": 115,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/WL_NVt1yYj94NrDBTr8MDCKZB0gNZrPG7_8OE60S8uY.jpeg?auto=webp&amp;s=8ed999e6cd497b9cba1e89582db16fc8e70887b2"
@@ -138,8 +187,8 @@
         "author": "BuriesIt",
         "title": "Excessive exercise without adequate recovery disrupts dopamine regulation in the brain. A study in mice found that dopamine levels remained elevated 48 hours after strenuous training, potentially explaining why overtrained athletes experience insomnia, anxiety, and persistent fatigue.",
         "content": "",
-        "upvotes": 7626,
-        "comments": 188,
+        "upvotes": 7829,
+        "comments": 191,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/MZqiDgHmBnZeFwZJ4mn2rhtWxEIXI7lYil26AbWZcDk.jpeg?auto=webp&amp;s=c337269d8d752a97eb78144627523eccaa569966"
@@ -151,8 +200,8 @@
         "author": "mvea",
         "title": "GLP-1 medications, especially semaglutide (Wegovy/ Ozempic) and tirzepatide (Zepbound/ Mounjaro), were associated with significantly lower risks of heart attack, heart failure and death among adults with serious mental illness, type 2 diabetes and obesity, finds study of more than 218,000 adults.",
         "content": "",
-        "upvotes": 3731,
-        "comments": 315,
+        "upvotes": 3971,
+        "comments": 323,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/uZW2rAj7LSLQj20LgSHBx4AHXxH83VVMpoHGhN63mzM.jpeg?auto=webp&amp;s=953a4ba9bda3ed2e5fee2937e329de4f4a78405f"
@@ -160,12 +209,22 @@
         "permalink": "/r/science/comments/1y6uttw/glp1_medications_especially_semaglutide_wegovy/"
     },
     {
+        "id": "1y86qx0",
+        "author": "NexaExplores",
+        "title": "Current-Driven Molecular Machine with Rotation-Enhanced Conductance",
+        "content": "",
+        "upvotes": 3,
+        "comments": 1,
+        "media": null,
+        "permalink": "/r/science/comments/1y86qx0/currentdriven_molecular_machine_with/"
+    },
+    {
         "id": "1y7axk6",
         "author": "Phylogenix",
         "title": "A global study estimates that CO\u2082 production from human metabolism increased by 74% between 1985 and 2015, reaching 2.05 billion tonnes annually, mainly due to population growth. Unlike fossil fuel emissions, the CO\u2082 humans exhale is part of the natural carbon cycle and does not drive global warming",
         "content": "",
-        "upvotes": 343,
-        "comments": 61,
+        "upvotes": 375,
+        "comments": 63,
         "media": null,
         "permalink": "/r/science/comments/1y7axk6/a_global_study_estimates_that_co\u2082_production_from/"
     },
@@ -174,8 +233,8 @@
         "author": "mvea",
         "title": "People with borderline personality disorder are more likely than healthy adults to misread accidental harm as deliberate. They recognized genuinely intentional harm just as accurately, so the difficulty appears specific to ambiguous situations rather than a blanket assumption of hostile intent.",
         "content": "",
-        "upvotes": 3993,
-        "comments": 379,
+        "upvotes": 4218,
+        "comments": 389,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/h9mrRNiBpqOGR7YG7Gfv7artz7Z3uK09Zq-nqLxzsS4.jpeg?auto=webp&amp;s=fbfbedcca320e8a1c6d611edc0deab476b04bb85"
@@ -187,8 +246,8 @@
         "author": "smurfyjenkins",
         "title": "Trees in urban environments reduce exposure to extreme heat, pollution, and energy consumption. They also boost property prices.",
         "content": "",
-        "upvotes": 808,
-        "comments": 19,
+        "upvotes": 828,
+        "comments": 20,
         "media": null,
         "permalink": "/r/science/comments/1y727ig/trees_in_urban_environments_reduce_exposure_to/"
     },
@@ -197,30 +256,17 @@
         "author": "sr_local",
         "title": "Hundreds of brain scans reveal that two areas of the brain (the entorhinal cortex and amygdala) begin to shrink before the hippocampus in Alzheimer's disease, potentially providing biomarkers for detecting the disease up to 5-10 years before clinical symptoms appear",
         "content": "",
-        "upvotes": 735,
+        "upvotes": 764,
         "comments": 3,
         "media": null,
         "permalink": "/r/science/comments/1y6y4j5/hundreds_of_brain_scans_reveal_that_two_areas_of/"
-    },
-    {
-        "id": "1y6vsgt",
-        "author": "Hrmbee",
-        "title": "Over 2,000 wild species live in our homes with us, study finds | The biodiversity of human dwellings: A dataset of 24,000 observations of indoor life in the United States and Canada",
-        "content": "",
-        "upvotes": 836,
-        "comments": 29,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/vJx465xRHrrFbdMwf0BQNsl_UZSXAqOM1RdUN8AzXXc.jpeg?auto=webp&amp;s=9115e82d0afe55b9e375773a3bd71d3af40b19f1"
-        },
-        "permalink": "/r/science/comments/1y6vsgt/over_2000_wild_species_live_in_our_homes_with_us/"
     },
     {
         "id": "1y7gc3x",
         "author": "Macchanoco",
         "title": "Behavioral economic profiles in theft recidivists with and without kleptomania",
         "content": "",
-        "upvotes": 40,
+        "upvotes": 51,
         "comments": 2,
         "media": {
             "type": "image",
@@ -229,12 +275,25 @@
         "permalink": "/r/science/comments/1y7gc3x/behavioral_economic_profiles_in_theft_recidivists/"
     },
     {
+        "id": "1y6vsgt",
+        "author": "Hrmbee",
+        "title": "Over 2,000 wild species live in our homes with us, study finds | The biodiversity of human dwellings: A dataset of 24,000 observations of indoor life in the United States and Canada",
+        "content": "",
+        "upvotes": 873,
+        "comments": 29,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/vJx465xRHrrFbdMwf0BQNsl_UZSXAqOM1RdUN8AzXXc.jpeg?auto=webp&amp;s=9115e82d0afe55b9e375773a3bd71d3af40b19f1"
+        },
+        "permalink": "/r/science/comments/1y6vsgt/over_2000_wild_species_live_in_our_homes_with_us/"
+    },
+    {
         "id": "1y6vzxf",
         "author": "Rootmap",
         "title": "A new study found that young viewers who experience sustained body pressure midway through watching Love Island are more likely to engage in dieting, muscle-building, and wanting cosmetic procedures by the season's end, suggesting a two-way cycle between appearance pressure and body-change desires.",
         "content": "",
-        "upvotes": 750,
-        "comments": 63,
+        "upvotes": 781,
+        "comments": 64,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/MQ25KGeug6ocAEN5foeV9N__DuIHAaV4fcaKZlrLATI.jpeg?auto=webp&amp;s=bb05a58764cbfe44cd32caa941438febdff752a6"
@@ -246,7 +305,7 @@
         "author": "chilladipa",
         "title": "Reprogramming insulin receptor activation with a de novo agonist to overcome severe preclinical insulin resistance | Science Translational Medicine",
         "content": "",
-        "upvotes": 43,
+        "upvotes": 54,
         "comments": 2,
         "media": null,
         "permalink": "/r/science/comments/1y7dvn1/reprogramming_insulin_receptor_activation_with_a/"
@@ -256,8 +315,8 @@
         "author": "NexaExplores",
         "title": "Bogong moths navigate with a light-dependent geomagnetic inclination compass",
         "content": "",
-        "upvotes": 25,
-        "comments": 4,
+        "upvotes": 28,
+        "comments": 6,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/CMJi7CRHy984TWSxalWQ_6dFFQWxzkOWgiSIKmoQxPo.png?auto=webp&amp;s=64d3ea7e72445a5706da727711da23cd6f8cfe4d"
@@ -269,8 +328,8 @@
         "author": "Wagamaga",
         "title": "How climate change is reshaping Utah\u2019s ski country. Peak snowpack has declined by about 30% compared to the late 1970s and early 1980s, even accounting for Utah\u2019s record-breaking snowpack in 2023. The county\u2019s average annual temperatures have also risen by 2 degrees Fahrenheit since 1979.",
         "content": "",
-        "upvotes": 768,
-        "comments": 21,
+        "upvotes": 803,
+        "comments": 22,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/wPcEe8MeslRKcePquLfPgOvbFlqOa9VK-Grn7msiWbw.jpeg?auto=webp&amp;s=0981e6c492abb2a4cc6a45d550b38b40ee681662"
@@ -282,8 +341,8 @@
         "author": "Remriel",
         "title": "Lonely people's brains split the same videos into events at different points, brain scans find",
         "content": "",
-        "upvotes": 3567,
-        "comments": 120,
+        "upvotes": 3752,
+        "comments": 121,
         "media": null,
         "permalink": "/r/science/comments/1y6h7as/lonely_peoples_brains_split_the_same_videos_into/"
     },
@@ -292,74 +351,12 @@
         "author": "mvea",
         "title": "Young adults mostly ignore clickbait social media posts, even when they contain true information, and those with better news media literacy engage with them least, while people more prone to misinformation struggle to tell true posts from false ones, finds a study with UK users aged 18-35.",
         "content": "",
-        "upvotes": 3420,
+        "upvotes": 3443,
         "comments": 108,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/rw_2YuF_L5JsHKZVsZVFA8vBORGY-wofk6GFP8fowFc.jpeg?auto=webp&amp;s=aa7484c43f0f6fd9f668e2898b0c890889319575"
         },
         "permalink": "/r/science/comments/1y6ajsf/young_adults_mostly_ignore_clickbait_social_media/"
-    },
-    {
-        "id": "1y6zciy",
-        "author": "chilladipa",
-        "title": "Motor abstraction training generalizes to the refinement of specific movement patterns | Nature Human Behaviour",
-        "content": "",
-        "upvotes": 55,
-        "comments": 4,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/9TF4PUFJQgqBZYEqQLDX7F36vfEYKJrCJtUn_tMNCYQ.png?auto=webp&amp;s=3903c3b04deb933fbc8cb3b9bd701dd3c8d00a03"
-        },
-        "permalink": "/r/science/comments/1y6zciy/motor_abstraction_training_generalizes_to_the/"
-    },
-    {
-        "id": "1y6hj13",
-        "author": "Remriel",
-        "title": "AI predicted liver disease complications from biopsies better than standard scores, study finds",
-        "content": "",
-        "upvotes": 330,
-        "comments": 13,
-        "media": null,
-        "permalink": "/r/science/comments/1y6hj13/ai_predicted_liver_disease_complications_from/"
-    },
-    {
-        "id": "1y5yjp3",
-        "author": "Wagamaga",
-        "title": "New Biomarker Improves Detection of Date-Rape Drug.  The marker that can reveal GHB intake for up to 48 hours after ingestion, solving a 30-year-old forensic challenge. The discovery could provide victims with answers, assist police in investigations, and strengthen legal safeguards more broadly.",
-        "content": "",
-        "upvotes": 3980,
-        "comments": 57,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/739X_d0SCcfxaDANbCbKIdCDJ-SOrO_7bh0A_kFUaJ4.jpeg?auto=webp&amp;s=90c85485f589a2888561b1850494db5117e13ee4"
-        },
-        "permalink": "/r/science/comments/1y5yjp3/new_biomarker_improves_detection_of_daterape_drug/"
-    },
-    {
-        "id": "1y69w9c",
-        "author": "Wagamaga",
-        "title": "Water levels fell sharply in world\u2019s rivers and lakes in two hottest years on record. The effects were particularly pronounced in South America, where river flows dropped by 17.8% and water in lakes and reservoirs fell by 16.5%, even as some areas experienced extreme rainfall and flooding",
-        "content": "",
-        "upvotes": 774,
-        "comments": 14,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/nUvLamdFMbIQNSnIsnb-fcyFYXXqq8-4kyY_ZudyxDQ.jpeg?auto=webp&amp;s=83e2eda23f790b99408c61298a3c7e15e8ca7efc"
-        },
-        "permalink": "/r/science/comments/1y69w9c/water_levels_fell_sharply_in_worlds_rivers_and/"
-    },
-    {
-        "id": "1y5ywjr",
-        "author": "mvea",
-        "title": "Taking ADHD medication during pregnancy didn't raise children's risk of ADHD, autism, learning or speech disorders, epilepsy or other brain development problems, so experts say mothers shouldn't automatically stop treatment, in a study of 3.6 million kids followed for about 10 years.",
-        "content": "",
-        "upvotes": 3556,
-        "comments": 150,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/t7jTxakcjnQTd1Kdxhsu6sLqeFB9dSJoCrIm-eLoeuw.jpeg?auto=webp&amp;s=6daf0da2ce2bd024d846f071a9bb15cdaca72bc4"
-        },
-        "permalink": "/r/science/comments/1y5ywjr/taking_adhd_medication_during_pregnancy_didnt/"
     }
 ]
