@@ -14,8 +14,8 @@
         "author": "EndoveProduct",
         "title": "What is the Best Film You Watched Last Week? (11/22/26 - 12/05/26)",
         "content": "We invite you to share the best film you watched this week, whether it\u2019s a recent release, a classic you\u2019ve revisited or a film you finally got around to seeing.\n\n**\u2014\u2014 RULES \u2014\u2014**\n\n**1. Comments that only contain the title will be removed**\n\n**2. ALWAYS use SPOILER TAGS**\n\n**3. Explain why you liked said film**",
-        "upvotes": 21,
-        "comments": 89,
+        "upvotes": 22,
+        "comments": 104,
         "media": null,
         "permalink": "/r/movies/comments/1yccbrk/what_is_the_best_film_you_watched_last_week/"
     },
@@ -24,8 +24,8 @@
         "author": "MarvelsGrantMan136",
         "title": "Seth Rogen says studio execs tried to pressure Olivia Wilde out of acting in \u2018The Invite\u2019",
         "content": "",
-        "upvotes": 5601,
-        "comments": 745,
+        "upvotes": 7114,
+        "comments": 836,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/6bbvEatdJYomfyg8ZxUJSLo1iT4IZ1PmL8Rc9GVqAHs.jpeg?auto=webp&amp;s=6b7266750b845ee8ef74b9a28b0dcaec383a3e09"
@@ -33,38 +33,12 @@
         "permalink": "/r/movies/comments/1ydhflh/seth_rogen_says_studio_execs_tried_to_pressure/"
     },
     {
-        "id": "1ydhpbs",
-        "author": "Glassbox315",
-        "title": "'Ocean\u2019s Eleven' Turns 25: Don Cheadle Still Stands by That \u2018Terrible\u2019 Cockney Accent",
-        "content": "",
-        "upvotes": 2987,
-        "comments": 401,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/52NOUpUi9uNbGnH4k2JCGkF7k6M3kRhw9Y9E7SjNX8w.jpeg?auto=webp&amp;s=f65bdfa24d7f90a4510c6d54c2cdc1a72612e9d6"
-        },
-        "permalink": "/r/movies/comments/1ydhpbs/oceans_eleven_turns_25_don_cheadle_still_stands/"
-    },
-    {
-        "id": "1ydmch3",
-        "author": "DoctorPoopMD",
-        "title": "Transformer One (2024) - Dir. Josh Cooley | Orion Pax Reborn",
-        "content": "",
-        "upvotes": 977,
-        "comments": 123,
-        "media": {
-            "type": "video",
-            "url": "https://v.redd.it/etb6nxpbtr5i1/CMAF_720.mp4?source=fallback"
-        },
-        "permalink": "/r/movies/comments/1ydmch3/transformer_one_2024_dir_josh_cooley_orion_pax/"
-    },
-    {
         "id": "1ydtio4",
         "author": "MarvelsGrantMan136",
         "title": "Official Poster for \u2018Road House 2\u2019",
         "content": "",
-        "upvotes": 261,
-        "comments": 328,
+        "upvotes": 1164,
+        "comments": 837,
         "media": {
             "type": "image",
             "url": "https://preview.redd.it/f4gqi1uldt5i1.jpeg?auto=webp&amp;s=975c80cb292ca98081bbb47e6ee391b074eff44a"
@@ -72,12 +46,74 @@
         "permalink": "/r/movies/comments/1ydtio4/official_poster_for_road_house_2/"
     },
     {
+        "id": "1ye02a4",
+        "author": "BunyipPouch",
+        "title": "New Image from 'In a Violent Nature 2'",
+        "content": "",
+        "upvotes": 306,
+        "comments": 55,
+        "media": {
+            "type": "image",
+            "url": "https://preview.redd.it/xnel6xvqzu5i1.png?auto=webp&amp;s=e2516ec2f9aaa547838271767f64f44521ff1b5e"
+        },
+        "permalink": "/r/movies/comments/1ye02a4/new_image_from_in_a_violent_nature_2/"
+    },
+    {
+        "id": "1ydhpbs",
+        "author": "Glassbox315",
+        "title": "'Ocean\u2019s Eleven' Turns 25: Don Cheadle Still Stands by That \u2018Terrible\u2019 Cockney Accent",
+        "content": "",
+        "upvotes": 4133,
+        "comments": 452,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/52NOUpUi9uNbGnH4k2JCGkF7k6M3kRhw9Y9E7SjNX8w.jpeg?auto=webp&amp;s=f65bdfa24d7f90a4510c6d54c2cdc1a72612e9d6"
+        },
+        "permalink": "/r/movies/comments/1ydhpbs/oceans_eleven_turns_25_don_cheadle_still_stands/"
+    },
+    {
+        "id": "1ydvs3p",
+        "author": "SanderSo47",
+        "title": "The Nightmare Before Christmas (1993, dir. Henry Selick) \u2013 Jack discovers Christmas Town.",
+        "content": "",
+        "upvotes": 411,
+        "comments": 34,
+        "media": {
+            "type": "video",
+            "url": "https://v.redd.it/3ml1iowywt5i1/CMAF_720.mp4?source=fallback"
+        },
+        "permalink": "/r/movies/comments/1ydvs3p/the_nightmare_before_christmas_1993_dir_henry/"
+    },
+    {
+        "id": "1ydmch3",
+        "author": "DoctorPoopMD",
+        "title": "Transformer One (2024) - Dir. Josh Cooley | Orion Pax Reborn",
+        "content": "",
+        "upvotes": 1339,
+        "comments": 159,
+        "media": {
+            "type": "video",
+            "url": "https://v.redd.it/etb6nxpbtr5i1/CMAF_720.mp4?source=fallback"
+        },
+        "permalink": "/r/movies/comments/1ydmch3/transformer_one_2024_dir_josh_cooley_orion_pax/"
+    },
+    {
+        "id": "1ydvur8",
+        "author": "GitanaSucia",
+        "title": "Nirvanna the Band the Show the Movie",
+        "content": "I\u2019ve been having a rough go lately and needed a laugh. Tried this movie on for size and had no idea what I was getting into. I have fallen head-over-heels for Matt Johnson in this film (even though that hat does not do him any favors). I am absolutely cackling my way through it. My dog keeps coming to check on me to make sure I\u2019m okay.\n\nI\u2019m really glad I made this selection. What fun! \ud83d\ude02\n\nETA:  Do you know how I can tell this is truly funny to me?  My food delivery got cancelled on me TWO TIMES NOW and I\u2019m still laughing my ass off. (Also I\u2019m hungry. Send help.)",
+        "upvotes": 254,
+        "comments": 78,
+        "media": null,
+        "permalink": "/r/movies/comments/1ydvur8/nirvanna_the_band_the_show_the_movie/"
+    },
+    {
         "id": "1yds6e1",
         "author": "Object-195",
         "title": "Legend of the Guardians: Owls of Ga'Hoole (2010) - Dir. Zack Snyder | Forest fire flight.",
         "content": "",
-        "upvotes": 221,
-        "comments": 64,
+        "upvotes": 423,
+        "comments": 149,
         "media": {
             "type": "video",
             "url": "https://v.redd.it/6ijwxx1f2t5i1/CMAF_1080.mp4?source=fallback"
@@ -85,12 +121,32 @@
         "permalink": "/r/movies/comments/1yds6e1/legend_of_the_guardians_owls_of_gahoole_2010_dir/"
     },
     {
+        "id": "1ydvu7n",
+        "author": "Eggsandtoastforever",
+        "title": "Just got my first 4K TV. What movies are the most beautiful to watch across streaming platforms?",
+        "content": "Ive been streaming on a laptop for years and just got a really nice 4k player with all the bells and whistles. I just finished watching Dune and it was a completely different experience. What are the best movies across streaming platforms or for rent that really test out a new, nice tv?\n\n  \nIm open to any really well shot TV as well. Accidentally posted this to r/television ",
+        "upvotes": 234,
+        "comments": 543,
+        "media": null,
+        "permalink": "/r/movies/comments/1ydvu7n/just_got_my_first_4k_tv_what_movies_are_the_most/"
+    },
+    {
+        "id": "1ydz7hr",
+        "author": "HappyBeliever1",
+        "title": "Frailty (2001) \u2013 How is this movie not talked about more?",
+        "content": "&amp;#x200B;\n\nI just watched Frailty for the first time in 2026 after asking AI to recommend something similar to Shutter Island. Somehow, this movie had flown under my radar for 25 years.\n\nWhat an absolute hidden gem.\n\nIt's gripping, unpredictable, atmospheric, and incredibly satisfying. The pacing is excellent, and the cinematography, color grading, editing, and sound design are remarkably well executed, especially considering its relatively modest budget.\n\nWhat impressed me most, though, was that the film gave me something to think about beyond the story itself.\n\nWithout giving anything away, as a person of faith, I walked away with a powerful reminder: even when no one is watching, we should strive to be the best versions of ourselves, treat others with kindness, and respect our fellow human beings.\n\nI'm genuinely surprised this film isn't mentioned more often alongside the great psychological thrillers.\n\nIf you haven't seen it, do yourself a favor: don't watch the trailer, don't read the synopsis, and don't look up the ending. Just go in blind.\n\nAn absolutely underrated masterpiece.\n\nAnyone else discovered this gem years after its release and wondered how they'd never heard of it before?",
+        "upvotes": 137,
+        "comments": 57,
+        "media": null,
+        "permalink": "/r/movies/comments/1ydz7hr/frailty_2001_how_is_this_movie_not_talked_about/"
+    },
+    {
         "id": "1ydowj4",
         "author": "BunyipPouch",
         "title": "New Poster for 'Rose' - Starring Sandra H\u00fcller ('Anatomy of a Fall') - Amidst the turmoil of the Thirty Years\u2019 War, somewhere in Germany, a mysterious soldier appears in a secluded protestant village.",
         "content": "",
-        "upvotes": 293,
-        "comments": 26,
+        "upvotes": 481,
+        "comments": 40,
         "media": {
             "type": "image",
             "url": "https://preview.redd.it/tqgngbewcs5i1.jpeg?auto=webp&amp;s=8658cba912193816e03e8541e86381569eed4154"
@@ -98,38 +154,51 @@
         "permalink": "/r/movies/comments/1ydowj4/new_poster_for_rose_starring_sandra_h\u00fcller/"
     },
     {
-        "id": "1ycza36",
-        "author": "MarvelsGrantMan136",
-        "title": "Official Posters for 'Spider-Man: Beyond the Spider-Verse'",
+        "id": "1ydw0fn",
+        "author": "Top_Report_4895",
+        "title": "It's A Wonderful Life (1946) - James Stewart - George Bailey's Speech to Potter &amp; the Loan Board",
         "content": "",
-        "upvotes": 16539,
-        "comments": 1056,
+        "upvotes": 136,
+        "comments": 23,
         "media": {
             "type": "image",
-            "url": "https://preview.redd.it/awcj7645xl5i1.jpeg?auto=webp&amp;s=ae32e4fff39af10025bd70c65f84fe5472e86483"
+            "url": "https://external-preview.redd.it/srJ0ZWhlrpEZoyPf62_NR_QFVq_BS5-Do5yqI8eNa6I.jpeg?auto=webp&amp;s=79409f26915880fa52641751c6c4c3cd0893f79e"
         },
-        "permalink": "/r/movies/comments/1ycza36/official_posters_for_spiderman_beyond_the/"
+        "permalink": "/r/movies/comments/1ydw0fn/its_a_wonderful_life_1946_james_stewart_george/"
     },
     {
-        "id": "1yd1fe8",
-        "author": "MarvelsGrantMan136",
-        "title": "Disney reportedly overhauled 80% of \u2018Hexed\u2019 in the nine months leading up to its release / The changes included a completely new story and a protagonist who was changed from a boy to a teenage girl",
+        "id": "1ydueex",
+        "author": "BunyipPouch",
+        "title": "Amazon MGM's 'Road House 2' (Starring Jake Gyllenhaal) Sets March 31, 2027 Release Date",
         "content": "",
-        "upvotes": 9942,
-        "comments": 1364,
+        "upvotes": 169,
+        "comments": 75,
         "media": {
             "type": "image",
-            "url": "https://external-preview.redd.it/778-19qm-lGyebVmYVXv7nleSfkQZ5SYLFE7JquzcFY.jpeg?auto=webp&amp;s=a9c59cc4ad806cce3bb21fe38b6efd57d4efa111"
+            "url": "https://external-preview.redd.it/HzFuuD90cYbfmCsGXZLGmRwrxH3RL42f6nHs9nm5za8.jpeg?auto=webp&amp;s=b139f4f297f42ce02de61573bba36bd396c8fcbb"
         },
-        "permalink": "/r/movies/comments/1yd1fe8/disney_reportedly_overhauled_80_of_hexed_in_the/"
+        "permalink": "/r/movies/comments/1ydueex/amazon_mgms_road_house_2_starring_jake_gyllenhaal/"
+    },
+    {
+        "id": "1ydrpbj",
+        "author": "Commercial_Avocado86",
+        "title": "Tony Gilroy says Will Arnett\u2019s Behemoth! character is based on his own failed rock career",
+        "content": "",
+        "upvotes": 220,
+        "comments": 23,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/mjSSpSYbDIh27YoGncbNSv33eKCee1ZPKanSgqkVWPo.jpeg?auto=webp&amp;s=05ff5bf9b2b4801fe482c7d4c5e18126bdc28bb5"
+        },
+        "permalink": "/r/movies/comments/1ydrpbj/tony_gilroy_says_will_arnetts_behemoth_character/"
     },
     {
         "id": "1ydmv9m",
         "author": "lawrencedun2002",
         "title": "\u2018Barbie 2\u2019 is moving closer to becoming a reality.",
         "content": "Skydance executive Dana Goldberg teased that the studio is \u201cworking on it\u201d as negotiations intensify ahead of a December deadline to retain the sequel rights.",
-        "upvotes": 246,
-        "comments": 115,
+        "upvotes": 399,
+        "comments": 145,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/j5rVZCh3_SjUFcwTbbnW-MBjRuahVq-5RAQVlpg3fJc.jpeg?auto=webp&amp;s=b39e28ba1303e1d908eaf22ad06bc89032515b93"
@@ -141,8 +210,8 @@
         "author": "Mary-Franklina",
         "title": "Training Day (2001) - Dir. Antoine Fuqua - King Kong ain't got s**t on me",
         "content": "",
-        "upvotes": 280,
-        "comments": 37,
+        "upvotes": 419,
+        "comments": 55,
         "media": {
             "type": "video",
             "url": "https://v.redd.it/5a441pwbkr5i1/CMAF_1080.mp4?source=fallback"
@@ -154,8 +223,8 @@
         "author": "xwing1212",
         "title": "A Christmas Story (1983) | Dir: Bob Clark | Ralphie visits Santa Claus",
         "content": "",
-        "upvotes": 319,
-        "comments": 143,
+        "upvotes": 425,
+        "comments": 156,
         "media": {
             "type": "video",
             "url": "https://v.redd.it/f1d626qbbr5i1/CMAF_1080.mp4?source=fallback"
@@ -163,12 +232,48 @@
         "permalink": "/r/movies/comments/1ydk0kp/a_christmas_story_1983_dir_bob_clark_ralphie/"
     },
     {
+        "id": "1yd1fe8",
+        "author": "MarvelsGrantMan136",
+        "title": "Disney reportedly overhauled 80% of \u2018Hexed\u2019 in the nine months leading up to its release / The changes included a completely new story and a protagonist who was changed from a boy to a teenage girl",
+        "content": "",
+        "upvotes": 10620,
+        "comments": 1433,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/778-19qm-lGyebVmYVXv7nleSfkQZ5SYLFE7JquzcFY.jpeg?auto=webp&amp;s=a9c59cc4ad806cce3bb21fe38b6efd57d4efa111"
+        },
+        "permalink": "/r/movies/comments/1yd1fe8/disney_reportedly_overhauled_80_of_hexed_in_the/"
+    },
+    {
+        "id": "1ycza36",
+        "author": "MarvelsGrantMan136",
+        "title": "Official Posters for 'Spider-Man: Beyond the Spider-Verse'",
+        "content": "",
+        "upvotes": 17288,
+        "comments": 1067,
+        "media": {
+            "type": "image",
+            "url": "https://preview.redd.it/awcj7645xl5i1.jpeg?auto=webp&amp;s=ae32e4fff39af10025bd70c65f84fe5472e86483"
+        },
+        "permalink": "/r/movies/comments/1ycza36/official_posters_for_spiderman_beyond_the/"
+    },
+    {
+        "id": "1ydr0vn",
+        "author": "Nothing_Whatsoever",
+        "title": "Comedies that are so unfunny they are funny?",
+        "content": "We all know about movies that are so bad they're good. These are usually movies that try to be serious, but fail so spectacularly they became fun to watch. Some well known \u201dclassics\u201d here are The Room, Birdemic and Plan 9 From Outer Space. \n\nComedies like this are not as common, probably because they are already trying to be funny but since they fail they become just boring or even aggrevating to watch. \n\nThen you have those comedies where the jokes are not funny in the slightest but they are just so stupid you can't help but laugh at them anyway. Comedies that are so unfunny they loop back around and become funny again. \n\nWhat are some examples of these type of comedies?",
+        "upvotes": 142,
+        "comments": 250,
+        "media": null,
+        "permalink": "/r/movies/comments/1ydr0vn/comedies_that_are_so_unfunny_they_are_funny/"
+    },
+    {
         "id": "1yd5482",
         "author": "yourfavchoom",
         "title": "\u2018Spider-Man: Beyond the Spider-Verse\u2019 Will Be The First Animated Made Entirely For IMAX Screens",
         "content": "",
-        "upvotes": 3863,
-        "comments": 257,
+        "upvotes": 4219,
+        "comments": 267,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/MwiHsynDImiQDTg6TzBJV-4yJVWIXqKTdDkpFSFZwME.jpeg?auto=webp&amp;s=27944ab031212872ef066563f20f59fb4d6a5913"
@@ -176,12 +281,48 @@
         "permalink": "/r/movies/comments/1yd5482/spiderman_beyond_the_spiderverse_will_be_the/"
     },
     {
+        "id": "1ydv0tq",
+        "author": "yizuman",
+        "title": "Ice Station Zebra (1968)",
+        "content": "This is a great movie, great actors and great storyline.\n\nThe movie is set during the cold war. I won't divulge any spoilers but if anyone is a fan of movie set during the cold war, this one would be a must to watch.\n\nDetails about the sub is pretty amazing, both exterior and interior.\n\nThe sub, fictionalized dubbed as \"USS Tigerfish\" hull number, \"SNN 509\".\n\nThe sub is modeled after the Skate class nuclear submarine.\n\nWhile I am amazed by the interior details of the sub, one thing I took an immediate notice of, providing the photo below...\n\n[Radioman area](https://i.imgur.com/nZNUwn1.jpeg)\n\nSee the glass bowl with a red sponge in it? You know what that is for? This was something my mother used all the time when she ran a real estate business. It's used to wet your fingertips when handling paperwork, to give your fingertips a better handle as one would flip through the pages in a quick manner.\n\nSomething of a detail that small that someone would go through all that trouble just to add this item into the set is in my opinion, very impressive. Some set coordinator, in my opinion, is a real genius. Makes me wonder if the set coordinator once served in the Navy??  Maybe once worked in a station such as the one shown in the image?\n\nNonetheless, this is a great movie, highly recommended to watch.\n\nThe movie is free to watch on YouTube btw.",
+        "upvotes": 57,
+        "comments": 30,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/qx8ZgiAgOT5lu2PgPZ3xRoijH7UUKpy8Jkwz1sz2rhU.jpeg?auto=webp&amp;s=3c55c8546c02674c705fb48f74d5caaa3bff358b"
+        },
+        "permalink": "/r/movies/comments/1ydv0tq/ice_station_zebra_1968/"
+    },
+    {
+        "id": "1ydxp5k",
+        "author": "fatdiscokid420",
+        "title": "Narc with Ray Liotta is one of the greatest movies I\u2019ve ever seen",
+        "content": "&gt;!So you have tape recording. How would you handle it? I think that as is usual the suspected perps get the murder pinned on them and Tellis suffers from the guilt for the rest of his days on desk duty. Oak was trying to do the right thing but should have just come clean sooner. He really did appear to be guilty and acted that way until his dying breath.!&lt; ",
+        "upvotes": 38,
+        "comments": 14,
+        "media": null,
+        "permalink": "/r/movies/comments/1ydxp5k/narc_with_ray_liotta_is_one_of_the_greatest/"
+    },
+    {
+        "id": "1ydv621",
+        "author": "GhostsinGlass",
+        "title": "Real Steel [2011] The title match between Atom and reigning champion Zeus in the World Robot Boxing league [Directed by Shawn Levy]",
+        "content": "Director is a Canadian named Shawn Levy who has no relation with Eugene Levy. \n\nThe kid playing Hugh Jackmans son is Dakota Goyo, another Canadian, no relation to a yoyo.\n\nHugh Jackmans love interest is played by another Canadian, Evangeline Lilly. \n\nAnother Canadian in the film, the antagonist Kevin Durand plays.. well Kevin Durand in any movie basically.\n\n\n\n",
+        "upvotes": 47,
+        "comments": 21,
+        "media": {
+            "type": "video",
+            "url": "https://v.redd.it/1wfa8tylqt5i1/CMAF_720.mp4?source=fallback"
+        },
+        "permalink": "/r/movies/comments/1ydv621/real_steel_2011_the_title_match_between_atom_and/"
+    },
+    {
         "id": "1ydk208",
         "author": "BunyipPouch",
         "title": "New Poster for Mubi's 'Nuisance Bear' - Winner of the Jury Documentary Grand Prize at Sundance - A polar bear's traditional migration path leads it into populated areas, sparking conflict between human interests and wild nature as the animal struggles to survive in a changing world.",
         "content": "",
-        "upvotes": 153,
-        "comments": 13,
+        "upvotes": 209,
+        "comments": 17,
         "media": {
             "type": "image",
             "url": "https://preview.redd.it/hbr4q04pbr5i1.jpeg?auto=webp&amp;s=ffca74171d1163d57d46e4b83d8e4f4548b3dd85"
@@ -189,35 +330,22 @@
         "permalink": "/r/movies/comments/1ydk208/new_poster_for_mubis_nuisance_bear_winner_of_the/"
     },
     {
-        "id": "1ydrpbj",
-        "author": "Commercial_Avocado86",
-        "title": "Tony Gilroy says Will Arnett\u2019s Behemoth! character is based on his own failed rock career",
-        "content": "",
-        "upvotes": 59,
-        "comments": 15,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/mjSSpSYbDIh27YoGncbNSv33eKCee1ZPKanSgqkVWPo.jpeg?auto=webp&amp;s=05ff5bf9b2b4801fe482c7d4c5e18126bdc28bb5"
-        },
-        "permalink": "/r/movies/comments/1ydrpbj/tony_gilroy_says_will_arnetts_behemoth_character/"
-    },
-    {
-        "id": "1ydr0vn",
-        "author": "Nothing_Whatsoever",
-        "title": "Comedies that are so unfunny they are funny?",
-        "content": "We all know about movies that are so bad they're good. These are usually movies that try to be serious, but fail so spectacularly they became fun to watch. Some well known \u201dclassics\u201d here are The Room, Birdemic and Plan 9 From Outer Space. \n\nComedies like this are not as common, probably because they are already trying to be funny but since they fail they become just boring or even aggrevating to watch. \n\nThen you have those comedies where the jokes are not funny in the slightest but they are just so stupid you can't help but laugh at them anyway. Comedies that are so unfunny they loop back around and become funny again. \n\nWhat are some examples of these type of comedies?",
-        "upvotes": 63,
-        "comments": 171,
+        "id": "1ye26ye",
+        "author": "ouch-my-side-hurts",
+        "title": "San Diego movie recommendations?",
+        "content": "I am visiting San Diego and have been thinking of movies based in/involving San Diego so I can extend the California experience. \n\nI am thinking \u201cAnchorman\u201d of course, and \u201cSome Like it Hot\u201d for Hotel Del Coronado. \n\nAny other suggestions?\n\n(As I said, I am visiting San Diego. THANKS TO ALL FOR YOUR SUGGESTIONS)",
+        "upvotes": 13,
+        "comments": 65,
         "media": null,
-        "permalink": "/r/movies/comments/1ydr0vn/comedies_that_are_so_unfunny_they_are_funny/"
+        "permalink": "/r/movies/comments/1ye26ye/san_diego_movie_recommendations/"
     },
     {
         "id": "1ydqq17",
         "author": "BunyipPouch",
         "title": "Laurence Rosenthal, Oscar-nominated composer of classic film scores such as 'The Miracle Worker', 'Peter the Great', and 'Becket', and winner of seven Emmys for his television music, died Friday at a hospital in Geneva, Switzerland. He was 100 years old.",
         "content": "",
-        "upvotes": 48,
-        "comments": 4,
+        "upvotes": 63,
+        "comments": 5,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/IATewW830dxF_d3RnYXU7i0Y7gu_wtvm9vPdQFVXOT8.jpeg?auto=webp&amp;s=4ce96fb092ad75b9526a7c4b61cdf41e7c5a73c2"
@@ -229,140 +357,9 @@
         "author": "artpayne",
         "title": "What's the most haunting final scene you've ever seen?",
         "content": "Without spoiling too much...\n\nThe original *Wicker Man* climactic scene.\n\nLord Summerisle: *\"Come. It is time to keep your appointment with the Wicker Man.\"*\n\nSergeant Howie: *\"O, God! O, Jesus Christ!\"*\n\n\ud83c\udfb5 \ud83c\udfb6 Sumer is Icumen in,\n\nLoudly sing, cuckoo!\n\nGrows the seed and blows the mead,\n\nAnd springs the wood anew;\n\nSing, cuckoo! \ud83c\udfb5 \ud83c\udfb6",
-        "upvotes": 168,
-        "comments": 630,
+        "upvotes": 201,
+        "comments": 722,
         "media": null,
         "permalink": "/r/movies/comments/1ydgp7j/whats_the_most_haunting_final_scene_youve_ever/"
-    },
-    {
-        "id": "1yczonn",
-        "author": "yourfavchoom",
-        "title": "Spider-Man: Beyond the Spider-Verse | Official Teaser",
-        "content": "",
-        "upvotes": 2248,
-        "comments": 432,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/T8su_U6t7lvlh5teXZxKg-mRfJlR6YKGomnETBGRCwc.jpeg?auto=webp&amp;s=c0f791aeddf3da339d2e1d3423c317ebd4c8a9f3"
-        },
-        "permalink": "/r/movies/comments/1yczonn/spiderman_beyond_the_spiderverse_official_teaser/"
-    },
-    {
-        "id": "1ydppqk",
-        "author": "AdSpecialist6598",
-        "title": "RIVER Official Trailer 2 (2027) Jessica Rothe",
-        "content": "",
-        "upvotes": 27,
-        "comments": 18,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/sEiWPAkGMF9MGiWFM66m4mqlo7wfiGPA2MgnoLAccqI.jpeg?auto=webp&amp;s=aeed2745c229edbf23a566567995550315277ccf"
-        },
-        "permalink": "/r/movies/comments/1ydppqk/river_official_trailer_2_2027_jessica_rothe/"
-    },
-    {
-        "id": "1yd1s1e",
-        "author": "Specific_Sentence261",
-        "title": "I\u2019ve been watching Shawshank Redemption for decades and now I finally understand it.",
-        "content": "For some background context, The Shawshank Redemption released in 1994 when I was 12 years old.  I didn\u2019t see it upon its release but I do remember the marketing material always highlighting the moment of Andy standing in the rain with his hands outstretched toward the heavens, finally free of Shawshank\u2026but was he?  Was this the moment Andy become free of those walls?  Was this moment \u201cThe Shawshank Redemption?\u201d  More on this later. \n\nI don\u2019t think I actually watched the film until my late teens or early 20s, some 5-8 years later, and I absolutely LOVED it!  I loved how it depicted the cons as both flawed but relatable humans.  I loved Morgan Freeman\u2019s voiceover and the absolute charm that Red portrayed on screen.  I loved how it depicted loyal friendship.  I was also fascinated with the character of Andy Dufresne, and how he was able to hold his head high despite the extreme injustice he had to face both before and during his time at Shawshank.  Andy taught me that there are things no one can ever take away from you, and that hope was always worth holding on to.  And boy, that reveal when it turns out Andy escaped is still exciting and fun every time.  \n\nThis is generally how I felt about the film for decades of rewatches.  I would go on to see more nuances, like how Brooks\u2019 story serves as a mirror to Red\u2019s, but in general I never really noticed how this film\u2019s most important character and theme kinda snuck under the radar for me.\n\nFast forward to a couple days ago and I noticed that Shawshank is on YouTube for free now so I put it on while I was multitasking on my computer.  What I noticed during this viewing is that now that I\u2019m 44 years old and creeping closer and closer to the ages of the character in this film, I have begun to realize I\u2019m seeing them in new lights, with one important standout; Elis Boyd Redding.  For the longest time, I believed that Andy Dufresne was the main character or the primary protagonist of The Shawshank Redemption and that all changed during this viewing.  I now believe Red is the protagonist of this story and that it is actually HIS redemption that is THE Shawshank Redemption.  Allow me explain my thinking.\n\nFirst, while the entire story of this film revolves around Andy, it is Red\u2019s point of view that we see it all through.  It is Red that tells us early on how he sized Andy up and what he thinks of him, we never get such a reciprocation from Andy about Red.  \nAndy might blast the opera music over the speakers for the entire prison to hear, but it is from Red that we get to know what it means to the cons as they listened to it, and what it meant to Red.\nRed tells us what it felt like to drink beer and tar that roof.\nIt is through Red that we discover what it means to be institutionalized, a fate that we can see Red fears has become his own.  \n\nSpeaking of being institutionalized, here\u2019s the thing about Andy.  What Red says about the walls of Shawshank, how you learn to depend on them, and how they drain you of hope - this was never true for Andy.  Andy was an anomaly in that prison because its walls never had any affect on his sense of self, and it never stopped him from hoping for the best.  I argue that while Andy did regain his physical autonomy as well as the ability to enact justice upon Shawshank, he never needed to be redeemed from it because it was never able to take anything away from him that truly mattered - like it did to Brooks.  \n\nIm not naive enough to believe I\u2019m adding any new brilliant insight  to the conversation about this film, but I do love it so much and this was a rather profound discovery for me.  What made it hit the hardest was a moment in the film that has never drained a single tear from me\u2026but on this viewing it had me bawling.  Here\u2019s the scene: Red is taking his bus to start his travels to Zihuatanejo while he narrates what this moment means to him.  He has rejected the path Brooks had taken and decided to hope again, and here\u2019s the quote that got me:\n\u201cI find I\u2019m so excited I can barely sit still or hold a thought in my head.  I think it\u2019s the excitement only a free man can feel.\u201d\n\nExcitement.  Red had passed over mere hope into a belief that he had wonderful things in store for him in the future.  To live the life Red had lived and then finally be able to feel an emotion like excitement again\u2026that\u2019s powerful.  This is the real Shawshank Redemption in my eyes now.  Red WAS affected by the walls, he had become institutionalized, he was in actual need of Redemption from that ugly place - and in the end he found his redemption.  Perfection.  \n\n ",
-        "upvotes": 1062,
-        "comments": 259,
-        "media": null,
-        "permalink": "/r/movies/comments/1yd1s1e/ive_been_watching_shawshank_redemption_for/"
-    },
-    {
-        "id": "1ydl25x",
-        "author": "lofty14",
-        "title": "Glenn Close and John Malkovich reunite to discuss 'Dangerous Liaisons,' The Hunger Games and memorable stories from their careers",
-        "content": "",
-        "upvotes": 46,
-        "comments": 2,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/cklsDz0D97DGlp-3kytj-8GSUM_1ndsTWEPk7DQ-gks.jpeg?auto=webp&amp;s=a9e2a4a27148a43a21cb34a824819008f8fbb2c0"
-        },
-        "permalink": "/r/movies/comments/1ydl25x/glenn_close_and_john_malkovich_reunite_to_discuss/"
-    },
-    {
-        "id": "1yd3659",
-        "author": "lofty14",
-        "title": "\u2018Spider-Man: Beyond the Spider-Verse\u2019 Duo Phil Lord and Chris Miller Tease Old and New Variants as Eye-Popping First Footage Drops Online",
-        "content": "",
-        "upvotes": 825,
-        "comments": 73,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/L6m_5UNrZG0Ziqtt7Dtia1nHKrtZ6Tz22K-3qohJ16U.jpeg?auto=webp&amp;s=aa1c0dad8406ef2905c49ee58fd83a1ac1e17883"
-        },
-        "permalink": "/r/movies/comments/1yd3659/spiderman_beyond_the_spiderverse_duo_phil_lord/"
-    },
-    {
-        "id": "1ycouql",
-        "author": "MarvelsGrantMan136",
-        "title": "Amanda Seyfried Tells All to Seth Rogen About Elizabeth Holmes, \u2018You Can See Everything\u2019 and Billy Evans\u2019 Nude Scene",
-        "content": "",
-        "upvotes": 4735,
-        "comments": 909,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/mSKj4hKaJCQQxL8gPLJXvksamEpZw8crweJs3An-Qz0.jpeg?auto=webp&amp;s=6f2729e9cba24e0cda23b9617d9ca1f6b115090b"
-        },
-        "permalink": "/r/movies/comments/1ycouql/amanda_seyfried_tells_all_to_seth_rogen_about/"
-    },
-    {
-        "id": "1ydn2u9",
-        "author": "Major-Feed5214",
-        "title": "Hot Fuzz fans - how often do you go back to try and pick up on more jokes/callbacks/payoffs?",
-        "content": "A genius British film as far as I\u2019m concerned with an incredibly dense and tight script - fits well with the generally rapid editing and the montages in particular.\n\nI\u2019ve watched it twice and consider myself quite observant and able to pick up on jokes, but am nowhere near discovering them all.\n\n\u201cFarmer\u2019s mums\u201d is probably my favourite.",
-        "upvotes": 27,
-        "comments": 40,
-        "media": null,
-        "permalink": "/r/movies/comments/1ydn2u9/hot_fuzz_fans_how_often_do_you_go_back_to_try_and/"
-    },
-    {
-        "id": "1ydb4wr",
-        "author": "Hot-Albatross2286",
-        "title": "Never Let Me Go",
-        "content": "The saddest movie I have seen so far. It\u2019s honestly one of the most heartbreaking movies I\u2019ve ever seen, because it\u2019s about three best friends who grow up together in this quiet, isolated boarding school, only to realize their entire purpose in life is to have their organs harvested until they \"complete\" and die. What really destroys you isn't that they try to fight it, because they don't\u2014they just quietly accept their fate, desperately trying to hold onto each other and find a tiny bit of love and humanity before their time runs out.",
-        "upvotes": 181,
-        "comments": 34,
-        "media": null,
-        "permalink": "/r/movies/comments/1ydb4wr/never_let_me_go/"
-    },
-    {
-        "id": "1yd4fb1",
-        "author": "countdooku975",
-        "title": "How the Grinch Stole Christmas (2000) | Dir: Ron Howard | The Grinch crashes out at the Whobilation",
-        "content": "",
-        "upvotes": 504,
-        "comments": 165,
-        "media": {
-            "type": "video",
-            "url": "https://v.redd.it/npj46uds1n5i1/CMAF_480.mp4?source=fallback"
-        },
-        "permalink": "/r/movies/comments/1yd4fb1/how_the_grinch_stole_christmas_2000_dir_ron/"
-    },
-    {
-        "id": "1yctuuu",
-        "author": "MoneyLibrarian9032",
-        "title": "Critics Choice Awards 2027 Nominations: \u2018The Odyssey\u2019 Breaks All-Time Record With 19 Nods",
-        "content": "",
-        "upvotes": 1781,
-        "comments": 653,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/gd-xxypoHTcRzUUKOzGKgp6EMy4iDEC9-nwEXKlHDls.jpeg?auto=webp&amp;s=59016ddbb800c4c36656ef514f4636373985d770"
-        },
-        "permalink": "/r/movies/comments/1yctuuu/critics_choice_awards_2027_nominations_the/"
-    },
-    {
-        "id": "1yd6k4g",
-        "author": "angryray",
-        "title": "In Your Opinion What Movie Character Was the Best at Turning Cursing Into an Art From.",
-        "content": "Who really let it flow, who sounded the coolest, or the most bad ass or crazy while doing it.\n\nOne obvious pick would be Samuel L. Jackson in Pulp Fiction, that mother fucker oozed style.\n\nBut my vote has to go to Robert Carlyle, as Begbie in Trainspotting. He really nailed that role, a complete psychopath, but hilarious.\n\nWho's your pick, and do you have a quote to go with it?",
-        "upvotes": 292,
-        "comments": 681,
-        "media": null,
-        "permalink": "/r/movies/comments/1yd6k4g/in_your_opinion_what_movie_character_was_the_best/"
     }
 ]
