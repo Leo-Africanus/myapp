@@ -1,11 +1,24 @@
 [
     {
+        "id": "1ynsi3w",
+        "author": "Wagamaga",
+        "title": "Human drivers take greater risks around self-driving cars by exploiting their cautious driving or over-trusting the technology, research finds. Drivers often cut off autonomous vehicles expecting them to yield, or tailgate them because they feel less obliged to show courtesy to a machine.",
+        "content": "",
+        "upvotes": 1056,
+        "comments": 198,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/6FH-3PML-0w-GKMwDzknxWCG7VM0b-iiVqRfV776Pho.jpeg?auto=webp&amp;s=343d66c76bad88546213678d3c9a34d5638354fd"
+        },
+        "permalink": "/r/science/comments/1ynsi3w/human_drivers_take_greater_risks_around/"
+    },
+    {
         "id": "1yneosm",
         "author": "solwater",
         "title": "A new antibiotic, saskemycin, found in Saskatchewan farm soil selectively kills tuberculosis bacteria in lab tests",
         "content": "",
-        "upvotes": 1669,
-        "comments": 50,
+        "upvotes": 3484,
+        "comments": 113,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/w-g__S2yLxWjNblnA16T6SWLtbFDAcww9sef57fzGKM.png?auto=webp&amp;s=e50f9bd59feddda93bad0755239be90e70d50cc3"
@@ -13,12 +26,58 @@
         "permalink": "/r/science/comments/1yneosm/a_new_antibiotic_saskemycin_found_in_saskatchewan/"
     },
     {
+        "id": "1ynvhf6",
+        "author": "Skoltech_",
+        "title": "Researchers developed a more memory-efficient way to compute the loss function when training recommender systems. In experiments, GPU memory usage dropped by 75\u201397% with no loss in quality.",
+        "content": "",
+        "upvotes": 165,
+        "comments": 5,
+        "media": null,
+        "permalink": "/r/science/comments/1ynvhf6/researchers_developed_a_more_memoryefficient_way/"
+    },
+    {
+        "id": "1ynloac",
+        "author": "thanhpham73",
+        "title": "Chronic cannabis use linked to weaker brain connections in middle-aged adults",
+        "content": "",
+        "upvotes": 798,
+        "comments": 257,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/TQCVvcueHvaOfMLS5oSot0ASz3ok-YqhjMgIHIoF17o.jpeg?auto=webp&amp;s=5d371b07c7834e96338baa546fc78431268fe6ee"
+        },
+        "permalink": "/r/science/comments/1ynloac/chronic_cannabis_use_linked_to_weaker_brain/"
+    },
+    {
+        "id": "1yn2owf",
+        "author": "mvea",
+        "title": "Our bodies may slowly digest themselves as we age: in old rats, digestive enzymes leaked out of a leaky gut and stayed active in the brain, liver and heart, where they can break down tissue, and a common pancreatitis drug cut that activity, bringing some organs back to levels seen in young rats.",
+        "content": "",
+        "upvotes": 6526,
+        "comments": 200,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/-jBYkUof6XOZ8-c9Xmp64twmmsCtmmaQwMZEN5K7j54.png?auto=webp&amp;s=2314e2fa57ec853f352da3e974b79d3f69cbde53"
+        },
+        "permalink": "/r/science/comments/1yn2owf/our_bodies_may_slowly_digest_themselves_as_we_age/"
+    },
+    {
+        "id": "1ynwnxo",
+        "author": "mvea",
+        "title": "Autistic girls and boys differ early in life, with girls increasingly avoiding sensory experiences by age 3, a gap not seen in non-autistic kids, while social and repetitive traits look alike, which may help explain why autism is often diagnosed later in girls. Study of 710 kids, 5 months-3 years.",
+        "content": "",
+        "upvotes": 64,
+        "comments": 3,
+        "media": null,
+        "permalink": "/r/science/comments/1ynwnxo/autistic_girls_and_boys_differ_early_in_life_with/"
+    },
+    {
         "id": "1yn6jh6",
         "author": "sr_local",
         "title": "Sauna bathing has positive effects on lipid metabolism: 30-minute sauna session reduced circulating triglycerides, and adding 15 minutes of sauna bathing after exercise 3 times/week for 8 weeks lowered \u201cbad\u201d cholesterol more than exercise alone, improving cardiovascular health",
         "content": "",
-        "upvotes": 2568,
-        "comments": 125,
+        "upvotes": 3589,
+        "comments": 166,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/kVgO_tDe-x-qbh4xRW8QQwgiO0aRgvL-tqObEdMhwQw.jpeg?auto=webp&amp;s=a80e69c87c37f8fbc166332cf5fea31df4e8eb0c"
@@ -26,12 +85,25 @@
         "permalink": "/r/science/comments/1yn6jh6/sauna_bathing_has_positive_effects_on_lipid/"
     },
     {
+        "id": "1ynqsec",
+        "author": "sr_local",
+        "title": "Smoking not only increases lung cancer risk but also alters the genetic mutations that drive tumor growth: people who smoked had higher mutation rates across all 21 lung cancer-related genes studied, with certain mutations giving cancer cells a greater growth advantage",
+        "content": "",
+        "upvotes": 152,
+        "comments": 18,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/QCsMoCZ6NQQFbi8DJGv4y5aFYqtLpXOdKAH2CCmeajc.jpeg?auto=webp&amp;s=003454528202494b19ccef05cac391cfa0c18d4b"
+        },
+        "permalink": "/r/science/comments/1ynqsec/smoking_not_only_increases_lung_cancer_risk_but/"
+    },
+    {
         "id": "1ymxzbw",
         "author": "mvea",
         "title": "Physicists have achieved a long-held dream: superconductivity around water\u2019s freezing point at 0 \u00b0C (273 kelvin). The material can carry electrical currents without resistance and do it in a realm that researchers consider relatively close to room temperature. Two other labs confirmed the results.",
         "content": "",
-        "upvotes": 8816,
-        "comments": 568,
+        "upvotes": 9809,
+        "comments": 582,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/tyd_bl8XyeB2TtfBrHDJKdb-S-fmvyR6j-67bE7xMos.jpeg?auto=webp&amp;s=fdba4219e423231c11a563ec56a8b7fd39b49a62"
@@ -43,8 +115,8 @@
         "author": "PHealthy",
         "title": "Tamiflu showed no benefit and a signal of harm in the first randomized trial in critically ill flu patients, 90-day mortality was 20% on a 5-day course vs 14% with no antiviral, OR 2.13 (95% CrI 1.03\u20134.52), n=442, even though many ICUs lacked equipoise to withhold it",
         "content": "",
-        "upvotes": 3032,
-        "comments": 295,
+        "upvotes": 3534,
+        "comments": 324,
         "media": null,
         "permalink": "/r/science/comments/1yn1v19/tamiflu_showed_no_benefit_and_a_signal_of_harm_in/"
     },
@@ -53,8 +125,8 @@
         "author": "mvea",
         "title": "Intense workouts close to bedtime may disrupt the deep sleep your brain uses to flush out its waste, while morning exercise may help set your body clock and afternoon exercise may boost circulation, suggests a review of human and animal studies on exercise timing, sleep, Alzheimer's and Parkinson's.",
         "content": "",
-        "upvotes": 3120,
-        "comments": 119,
+        "upvotes": 3965,
+        "comments": 144,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/yNxCklzldjTbfX8zkMisQRu8FIDFg_PQZ64SId3gnu0.jpeg?auto=webp&amp;s=c4c1dff761755ce9b7d2bb8f9a1daf3f8e4ad753"
@@ -66,8 +138,8 @@
         "author": "Wagamaga",
         "title": "New research has found people who scored high on the Moral Defensiveness Scale were significantly less willing to help, live near, or work alongside someone who disagreed with them. They were also much more likely to cut those people out of their social circles",
         "content": "",
-        "upvotes": 2417,
-        "comments": 1255,
+        "upvotes": 2776,
+        "comments": 1324,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/BSbpFC0PMl8d8237TFIkJRFlz0frGbkY0GsIq8KAM98.jpeg?auto=webp&amp;s=c8631a9daaecdeaf2e7ce55003e19eea4d5c6410"
@@ -75,12 +147,25 @@
         "permalink": "/r/science/comments/1ymzi3k/new_research_has_found_people_who_scored_high_on/"
     },
     {
+        "id": "1ynwtcs",
+        "author": "mvea",
+        "title": "Green tea compound EGCG blocked toxic amyloid-beta clumping, eased brain inflammation and protected nerve cell connections, after a new study found that inflammation elsewhere in the body makes a protein fragment called SAA27 that speeds up Alzheimer's-linked buildup of amyloid-beta in the brain.",
+        "content": "",
+        "upvotes": 15,
+        "comments": 2,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/NSOZUrurrCFAoirCa1yR_qbU1NMpZ_7lwJUOCuLHxss.jpeg?auto=webp&amp;s=eb53d9571f058373811f595316e37ee04595de23"
+        },
+        "permalink": "/r/science/comments/1ynwtcs/green_tea_compound_egcg_blocked_toxic_amyloidbeta/"
+    },
+    {
         "id": "1yn0zc8",
         "author": "FreeHugs23",
         "title": "Childhood sadness isn\u2019t always a phase kids simply outgrow\u2014it\u2019s linked to less satisfying adult romance. Lower psychological well-being in adulthood emerged as a central link between early sadness and later relationship dissatisfaction.",
         "content": "",
-        "upvotes": 1534,
-        "comments": 45,
+        "upvotes": 1919,
+        "comments": 48,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/UOyfO1zkWOYwYL4KO6GgwrdSmwvV-79m6JMYPSPcmqI.jpeg?auto=webp&amp;s=8c4b7ab2dda6c8efd2604984092d8571d5ea81ad"
@@ -92,8 +177,8 @@
         "author": "Wagamaga",
         "title": "Children's brains start out remarkably similar to one another and grow more unique with age. Using repeated fMRI scans to map individual brain connectivity, researchers found that functional brain networks diverge on an individual basis as people get older.",
         "content": "",
-        "upvotes": 321,
-        "comments": 10,
+        "upvotes": 519,
+        "comments": 14,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/Sg67umO_Dk-_efliwew0JX-Il2rKFKFxdDYQ4kg8oRw.png?auto=webp&amp;s=8a0e8cf7e8257dcc63a8e11b817177d27262b29b"
@@ -105,7 +190,7 @@
         "author": "GeoGeoGeoGeo",
         "title": "Greenland ice cores point to a tropical eruption near the start of the Younger Dryas - Sulfur chemistry suggests that one large volcanic blast reached high into the stratosphere just as the Northern Hemisphere slid back into near-glacial cold",
         "content": "",
-        "upvotes": 124,
+        "upvotes": 171,
         "comments": 10,
         "media": {
             "type": "image",
@@ -118,8 +203,8 @@
         "author": "Hrmbee",
         "title": "A good shake makes bubbles unpoppable, engineers discover | Suppressing drainage-induced rupture through vibration",
         "content": "",
-        "upvotes": 197,
-        "comments": 17,
+        "upvotes": 270,
+        "comments": 19,
         "media": null,
         "permalink": "/r/science/comments/1yn66jd/a_good_shake_makes_bubbles_unpoppable_engineers/"
     },
@@ -128,8 +213,8 @@
         "author": "yahoonews",
         "title": "Scientists have discovered the first new species of land mammal in the United States in more than 80 years based on newly collected specimens: a tiny shrew living in Colorado\u2019s San Juan Mountains.",
         "content": "",
-        "upvotes": 437,
-        "comments": 20,
+        "upvotes": 516,
+        "comments": 22,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/YLkjOxCx_zW17YpeGroMEM1LJnk1vp-Y9zHt46t_moY.jpeg?auto=webp&amp;s=487fab5ca999e837d53539f5b5ae26e665407c9f"
@@ -141,8 +226,8 @@
         "author": "UCBerkeley",
         "title": "Scientists solve mystery of solar heating thanks to Parker Solar Probe data",
         "content": "",
-        "upvotes": 76,
-        "comments": 2,
+        "upvotes": 115,
+        "comments": 3,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/Pt9PzO8DQipMih1eL0Sr1Ag5QcfgVlDbrFZKmBWke1c.jpeg?auto=webp&amp;s=78fc728b4f665e18a9397e19d4f297adcf69fd1f"
@@ -150,25 +235,12 @@
         "permalink": "/r/science/comments/1yn8idh/scientists_solve_mystery_of_solar_heating_thanks/"
     },
     {
-        "id": "1ynloac",
-        "author": "thanhpham73",
-        "title": "Chronic cannabis use linked to weaker brain connections in middle-aged adults",
-        "content": "",
-        "upvotes": 9,
-        "comments": 23,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/TQCVvcueHvaOfMLS5oSot0ASz3ok-YqhjMgIHIoF17o.jpeg?auto=webp&amp;s=5d371b07c7834e96338baa546fc78431268fe6ee"
-        },
-        "permalink": "/r/science/comments/1ynloac/chronic_cannabis_use_linked_to_weaker_brain/"
-    },
-    {
         "id": "1ymys93",
         "author": "Rootmap",
         "title": "Researchers found that the diabetes medication sotagliflozin reduces the risk of heart attacks and strokes by blocking both SGLT1 and SGLT2 proteins, which decreases platelet activity and prevents dangerous blood clots from forming without increasing the risk of bleeding.",
         "content": "",
-        "upvotes": 230,
-        "comments": 15,
+        "upvotes": 292,
+        "comments": 16,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/EsakmjMyqzIf6ZoMmN_shuAuGYrRzunRNQtNBne2jOo.jpeg?auto=webp&amp;s=8515eb12dbd38b57af4ee9e02faeafc1c15b2c02"
@@ -176,11 +248,63 @@
         "permalink": "/r/science/comments/1ymys93/researchers_found_that_the_diabetes_medication/"
     },
     {
+        "id": "1ynk3v1",
+        "author": "Macchanoco",
+        "title": "Endogenous cell competition kills pathogenic de novo mutant cells but declines under pH stress",
+        "content": "",
+        "upvotes": 13,
+        "comments": 3,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/XquywZRQ7jqGaCf5GJ-VFFFBxwAcBotxxR3uBfkD530.png?auto=webp&amp;s=7f1cd933bb4e4a69ddc7af892bddc015ab0fc079"
+        },
+        "permalink": "/r/science/comments/1ynk3v1/endogenous_cell_competition_kills_pathogenic_de/"
+    },
+    {
+        "id": "1ym7mab",
+        "author": "mvea",
+        "title": "Almost nobody eats enough fruit, and it is the biggest diet-related cause of lost healthy years worldwide, ahead of too much salt and too few whole grains, finds a study of 204 countries. Fewer than 1% of adults eat the 345 g a day linked to lowest risk, versus a global average of about 100 g.",
+        "content": "",
+        "upvotes": 21870,
+        "comments": 3919,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/x4bgnSOzw1usFjHTivAQutR6iqOvJtw3z8qweO2LDik.jpeg?auto=webp&amp;s=8cfdc719e95af6f0c0386eef40d7ed4cfcb38946"
+        },
+        "permalink": "/r/science/comments/1ym7mab/almost_nobody_eats_enough_fruit_and_it_is_the/"
+    },
+    {
+        "id": "1ynika8",
+        "author": "sylvyrfyre",
+        "title": "Impaired mitochondrial tRNA processing reprograms cellular homeostasis via integrated stress and quality control pathways | Communications Biology",
+        "content": "",
+        "upvotes": 13,
+        "comments": 2,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/tf5_MF42wrfWV4AI0HL5jcTgcyeL-cD-bjy3YRPKVoE.png?auto=webp&amp;s=5eceebdffc106c167c274c118acd8c6c7fbefaa4"
+        },
+        "permalink": "/r/science/comments/1ynika8/impaired_mitochondrial_trna_processing_reprograms/"
+    },
+    {
+        "id": "1ynx575",
+        "author": "Mysterious_Move9034",
+        "title": "Anthropic offers $100m in grants to test AI-generated biology conjectures",
+        "content": "",
+        "upvotes": 0,
+        "comments": 1,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/E4KqKLjzmFnsWw8ohUFwC-T962MUrL7Sz3lb_cRBvZM.jpeg?auto=webp&amp;s=2c42cf4e844731086896ef2a6c5c53b0e0954aff"
+        },
+        "permalink": "/r/science/comments/1ynx575/anthropic_offers_100m_in_grants_to_test/"
+    },
+    {
         "id": "1ymtne6",
         "author": "PHealthy",
         "title": "157 people started long-acting injectable PrEP during an HIV outbreak among people who inject drugs in rural Maine (49 cases, 2023\u20132026). New diagnoses have slowed to about 1 a month, though the outbreak is ongoing",
         "content": "",
-        "upvotes": 237,
+        "upvotes": 258,
         "comments": 15,
         "media": {
             "type": "image",
@@ -193,7 +317,7 @@
         "author": "sr_local",
         "title": "Faster physical development during childhood was associated with accelerated biological aging in midlife, while greater social maturity at age 3 was linked to slower aging",
         "content": "",
-        "upvotes": 1855,
+        "upvotes": 1909,
         "comments": 42,
         "media": {
             "type": "image",
@@ -202,37 +326,11 @@
         "permalink": "/r/science/comments/1ymdw4m/faster_physical_development_during_childhood_was/"
     },
     {
-        "id": "1ynika8",
-        "author": "sylvyrfyre",
-        "title": "Impaired mitochondrial tRNA processing reprograms cellular homeostasis via integrated stress and quality control pathways | Communications Biology",
-        "content": "",
-        "upvotes": 3,
-        "comments": 2,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/tf5_MF42wrfWV4AI0HL5jcTgcyeL-cD-bjy3YRPKVoE.png?auto=webp&amp;s=5eceebdffc106c167c274c118acd8c6c7fbefaa4"
-        },
-        "permalink": "/r/science/comments/1ynika8/impaired_mitochondrial_trna_processing_reprograms/"
-    },
-    {
-        "id": "1ynk3v1",
-        "author": "Macchanoco",
-        "title": "Endogenous cell competition kills pathogenic de novo mutant cells but declines under pH stress",
-        "content": "",
-        "upvotes": 2,
-        "comments": 2,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/XquywZRQ7jqGaCf5GJ-VFFFBxwAcBotxxR3uBfkD530.png?auto=webp&amp;s=7f1cd933bb4e4a69ddc7af892bddc015ab0fc079"
-        },
-        "permalink": "/r/science/comments/1ynk3v1/endogenous_cell_competition_kills_pathogenic_de/"
-    },
-    {
         "id": "1ymznhe",
         "author": "Wagamaga",
         "title": "European heatwaves meet low water levels. Eight of the ten most severe years for overlapping heatwaves and low river flows since 1961 happened during the 1991\u20132020 timeframe. Shrinking glaciers and reduced snowpack are compounding the drop in summer river levels across the Alps.",
         "content": "",
-        "upvotes": 51,
+        "upvotes": 61,
         "comments": 4,
         "media": {
             "type": "image",
@@ -245,7 +343,7 @@
         "author": "Mysterious_Move9034",
         "title": "Artificial intelligence drives divergent emission futures",
         "content": "",
-        "upvotes": 21,
+        "upvotes": 23,
         "comments": 1,
         "media": {
             "type": "image",
@@ -258,8 +356,8 @@
         "author": "Soft_Grass8428",
         "title": "South Korean study shows greater residential proximity to nuclear plants associated with higher cancer rates",
         "content": "",
-        "upvotes": 1008,
-        "comments": 180,
+        "upvotes": 1096,
+        "comments": 181,
         "media": null,
         "permalink": "/r/science/comments/1ymeget/south_korean_study_shows_greater_residential/"
     },
@@ -268,110 +366,9 @@
         "author": "mvea",
         "title": "Eating tree nuts like walnuts is linked to certain gut bacteria, less weight gain and a lower risk of type 2 diabetes, but peanuts showed no such link, finds a study of 7,738 adults, with the top nut-linked microbe tied to a 39% lower diabetes risk and nut eaters gaining 0.5 to 1 kg less over time.",
         "content": "",
-        "upvotes": 1783,
-        "comments": 143,
+        "upvotes": 1847,
+        "comments": 144,
         "media": null,
         "permalink": "/r/science/comments/1ym94h3/eating_tree_nuts_like_walnuts_is_linked_to/"
-    },
-    {
-        "id": "1ymkn3f",
-        "author": "natematias",
-        "title": "Three quarters of tech + society findings in leading journals cannot be independently verified due to corporate restrictions",
-        "content": "",
-        "upvotes": 377,
-        "comments": 8,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/psQ3e-eKHipTeno8sYPb4L2gVMBXa4-RiHriB7yvOvM.jpeg?auto=webp&amp;s=6393043507386ed9a3ab849264152781d6f095a8"
-        },
-        "permalink": "/r/science/comments/1ymkn3f/three_quarters_of_tech_society_findings_in/"
-    },
-    {
-        "id": "1ymfy40",
-        "author": "JAMA_Network",
-        "title": "Sales of kratom-related products surged in US convenience stores over the past decade, reaching more than 7 million units in 2025 before declining in 2026, according to a new JAMA study.",
-        "content": "",
-        "upvotes": 503,
-        "comments": 308,
-        "media": null,
-        "permalink": "/r/science/comments/1ymfy40/sales_of_kratomrelated_products_surged_in_us/"
-    },
-    {
-        "id": "1ymrdou",
-        "author": "BitSizeBrain",
-        "title": "Adolescent girls who used social media more frequently showed greater mental health risks regardless of their genetic susceptibility, while researchers found no evidence that heavier use widened genetically associated differences in mental health among 2,248 UK adolescents",
-        "content": "",
-        "upvotes": 100,
-        "comments": 5,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/-Hpi3pc8qwfn-XN2PlAsIoTjdztGjbPnfo0Auxc23y4.jpeg?auto=webp&amp;s=c82a422fbf81f9ce11b14bac5e92afef77f16962"
-        },
-        "permalink": "/r/science/comments/1ymrdou/adolescent_girls_who_used_social_media_more/"
-    },
-    {
-        "id": "1ym4fua",
-        "author": "mvea",
-        "title": "Hard cheeses, like cheddar, can be part of a heart-healthy diet, and may not contribute to the risk of heart disease or diabetes, if daily consumption is limited to 40 grams. Eating hard cheeses may promote cardiovascular health by dilating blood vessels and through anti-inflammatory properties.",
-        "content": "",
-        "upvotes": 2548,
-        "comments": 279,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/4Ygys33FIBU9sjEbgKqKEjyELtqPrQaSWx1GdLmloGM.jpeg?auto=webp&amp;s=0b3c00be8cb208f63b3b6f40ba131750408d3b4c"
-        },
-        "permalink": "/r/science/comments/1ym4fua/hard_cheeses_like_cheddar_can_be_part_of_a/"
-    },
-    {
-        "id": "1ym6jbv",
-        "author": "Wagamaga",
-        "title": "Study finds brain differences in autistic children with specific phobia, a common form of anxiety. About 40% of autistic children experience specific phobia (often tied to everyday sensory triggers like flushing toilets or hand sanitizer), compared with 6\u201310% of non-autistic children",
-        "content": "",
-        "upvotes": 1339,
-        "comments": 148,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/ScXGHMLalO2Ev1XybfG2q7_ETUeep7-Tf7ZarPh1_js.jpeg?auto=webp&amp;s=ad7f645cbf23d6e4f0c99c90a3f31d665e664940"
-        },
-        "permalink": "/r/science/comments/1ym6jbv/study_finds_brain_differences_in_autistic/"
-    },
-    {
-        "id": "1ym9xhf",
-        "author": "Rootmap",
-        "title": "Researchers have discovered that an experimental drug called NOCbi (nitrosyl-cobinamide) can reverse signs of cellular aging, boost bone volume and strength, and stimulate new bone growth in older mice, offering a promising potential treatment for human osteoporosis.",
-        "content": "",
-        "upvotes": 538,
-        "comments": 21,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/jgLkCenAKllDzDNk8TwNnYJbfsLtjGaSsBylZxuiEdc.jpeg?auto=webp&amp;s=ab9c5ab32c6e4b7faab3224128534a9a04c6e8af"
-        },
-        "permalink": "/r/science/comments/1ym9xhf/researchers_have_discovered_that_an_experimental/"
-    },
-    {
-        "id": "1ymbmba",
-        "author": "Rootmap",
-        "title": "A new study found that higher estrogen during the menstrual cycle boosts short-term working memory for most women, depending on their dopamine-regulating genes.",
-        "content": "",
-        "upvotes": 228,
-        "comments": 1,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/88fSa-bpRO-gymodF3t3WUzA493Wv8xfwh5laEFKV4s.jpeg?auto=webp&amp;s=0d41717e44a99fad1375d2b289b93b5ef2519942"
-        },
-        "permalink": "/r/science/comments/1ymbmba/a_new_study_found_that_higher_estrogen_during_the/"
-    },
-    {
-        "id": "1ymdpyu",
-        "author": "eduardpetiska1",
-        "title": "Evolutionary Discovery in Nature: The Pituitary Gland Originated as a Paired Organ in the Mouth",
-        "content": "",
-        "upvotes": 162,
-        "comments": 1,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/Sb2NQSNTLwS4QhCE6HGezQOocbjjO3lxkA_onpb3f1w.png?auto=webp&amp;s=afc7a599b3d66542a736b05fe9323d9385f2d5c3"
-        },
-        "permalink": "/r/science/comments/1ymdpyu/evolutionary_discovery_in_nature_the_pituitary/"
     }
 ]
