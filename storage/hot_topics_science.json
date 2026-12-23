@@ -4,8 +4,8 @@
         "author": "mvea",
         "title": "The inside of the womb is not completely dark. In direct sun on a bare belly, a fetus may get as much light as a clear moonlit night, a computer modelling study suggests. One thin layer of clothing cuts this about 1,000-fold. Red light gets through best, about 5 million times more than blue light.",
         "content": "",
-        "upvotes": 7401,
-        "comments": 222,
+        "upvotes": 10597,
+        "comments": 301,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/ArOzmGAfHab4fYN-dBl99erEbQNGqI2_eGWQEYl1qTY.png?auto=webp&amp;s=01090f38eaae83a490cc07ef2475cbb206aa8ad4"
@@ -17,8 +17,8 @@
         "author": "Wagamaga",
         "title": "Brain charts reveal children with ADHD actually fall into two opposite neurological profiles despite having the exact same core symptoms. While group averages look identical, individual scans show one group has smaller volumes and delayed maturation, while the other exhibits larger brain volumes.",
         "content": "",
-        "upvotes": 1112,
-        "comments": 50,
+        "upvotes": 2788,
+        "comments": 104,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/eWLQ1EbcRDM9zvCvOx0Kk5bNecoxM_5fGrJpT5O64oE.jpeg?auto=webp&amp;s=276f129bb63b1c777289eafcd2a10fe850bbf5e7"
@@ -26,25 +26,12 @@
         "permalink": "/r/science/comments/1yrq9c5/brain_charts_reveal_children_with_adhd_actually/"
     },
     {
-        "id": "1yrpsnn",
-        "author": "Rootmap",
-        "title": "A new meta-analysis found that roughly three in four people with major depressive disorder have an insecure attachment style, making them significantly more likely to experience fearful, anxious, or avoidant attachment and much less likely to feel securely attached than healthy individuals.",
-        "content": "",
-        "upvotes": 905,
-        "comments": 48,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/ONz0TBPB6KQmMMQiNk7QUlKmOlgIchR6I_xFPeFjiJg.jpeg?auto=webp&amp;s=910f2bf64bc05a4bd50715c64d3c5c32fe12b884"
-        },
-        "permalink": "/r/science/comments/1yrpsnn/a_new_metaanalysis_found_that_roughly_three_in/"
-    },
-    {
         "id": "1yrt3wb",
         "author": "mvea",
         "title": "Weight loss drugs like Ozempic are now preferred over metformin for type 2 diabetes in new US guidelines. The reason is heart and kidney protection, not just weight loss. Metformin drops to third choice. Another group of pills, called SGLT2 inhibitors, also now ranks ahead of it.",
         "content": "",
-        "upvotes": 482,
-        "comments": 58,
+        "upvotes": 1157,
+        "comments": 143,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/o2-IU3ypg_WMbZCPf8patL6ZSlAQGA9djzg0fQjmYWQ.png?auto=webp&amp;s=8d8d85ca0ecf11661174b56834b96e6996e165d1"
@@ -52,12 +39,61 @@
         "permalink": "/r/science/comments/1yrt3wb/weight_loss_drugs_like_ozempic_are_now_preferred/"
     },
     {
+        "id": "1yrw40j",
+        "author": "FreeHugs23",
+        "title": "Feeling understood drives romantic commitment more than general happiness. Feeling understood is associated with higher commitment than general happiness is, and the overall link between these feelings and commitment is strongest in newer relationships.",
+        "content": "",
+        "upvotes": 766,
+        "comments": 14,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/TL5AUR-relA2I9D2kULJgh7-ZPgFH3ZlCbCaS6JskLg.jpeg?auto=webp&amp;s=0e73127f7be019d37f27ff2f1517532dad5ed7a6"
+        },
+        "permalink": "/r/science/comments/1yrw40j/feeling_understood_drives_romantic_commitment/"
+    },
+    {
+        "id": "1yrpsnn",
+        "author": "Rootmap",
+        "title": "A new meta-analysis found that roughly three in four people with major depressive disorder have an insecure attachment style, making them significantly more likely to experience fearful, anxious, or avoidant attachment and much less likely to feel securely attached than healthy individuals.",
+        "content": "",
+        "upvotes": 1962,
+        "comments": 86,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/ONz0TBPB6KQmMMQiNk7QUlKmOlgIchR6I_xFPeFjiJg.jpeg?auto=webp&amp;s=910f2bf64bc05a4bd50715c64d3c5c32fe12b884"
+        },
+        "permalink": "/r/science/comments/1yrpsnn/a_new_metaanalysis_found_that_roughly_three_in/"
+    },
+    {
+        "id": "1ys08cb",
+        "author": "FreeHugs23",
+        "title": "AI sometimes gives credit where it\u2019s not due in research citations. The hallucinated references disproportionately assign credit to already-prominent male scholars, suggesting that LLM-generated errors may reinforce existing inequities in scientific recognition.",
+        "content": "",
+        "upvotes": 301,
+        "comments": 31,
+        "media": null,
+        "permalink": "/r/science/comments/1ys08cb/ai_sometimes_gives_credit_where_its_not_due_in/"
+    },
+    {
+        "id": "1yrxgly",
+        "author": "sr_local",
+        "title": "A neurobiological signature of profound autism can be detected in toddlers aged 1\u20133 before clinical profiles are clearly differentiated: fMRI scans and machine learning revealed almost no activity in the superior temporal cortex in response to social speech, potentially enabling earlier intervention",
+        "content": "",
+        "upvotes": 374,
+        "comments": 30,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/TAz13wGUwjRr5ZVcd-WAzJfg2HMVmWGiIX45dUxi29k.png?auto=webp&amp;s=dc53a68cca5c76dc90ad52de767908576bc663db"
+        },
+        "permalink": "/r/science/comments/1yrxgly/a_neurobiological_signature_of_profound_autism/"
+    },
+    {
         "id": "1yra9sl",
         "author": "mvea",
         "title": "People paralysed by severe spinal cord injuries moved their legs again at will with an implant that sends electrical pulses to the spine. Some brain-to-body links seem to survive even the worst injuries. In a study, all 47 patients moved at least one joint and over 80% moved at least four of six.",
         "content": "",
-        "upvotes": 6250,
-        "comments": 54,
+        "upvotes": 6679,
+        "comments": 57,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/gvhWLR6iMgQuAIlwa7O_33w7pHKKdGUHXlXNRqTJBms.jpeg?auto=webp&amp;s=3a10279e65dcdf855526b670687ab4877db4ae0d"
@@ -69,8 +105,8 @@
         "author": "Wagamaga",
         "title": "New research finds that young children prioritize exploring the unknown over guaranteed payouts, trading immediate rewards for information about how the world works",
         "content": "",
-        "upvotes": 3237,
-        "comments": 38,
+        "upvotes": 3752,
+        "comments": 39,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/jXOF6HJxTcZup0xRvvFWwvYpWOmzSLmkPasg7NNyfzk.jpeg?auto=webp&amp;s=932ba4a2411c847e9c4fd044480d883460d95bac"
@@ -78,35 +114,22 @@
         "permalink": "/r/science/comments/1yrc14z/new_research_finds_that_young_children_prioritize/"
     },
     {
-        "id": "1yrjbxr",
-        "author": "Reasonable_Pool9463",
-        "title": "Blindfolded volunteers could distinguish textures through an extra robotic thumb that had no touch sensors and was completely unpowered. After just seven days of training, brain scans showed that the brain processed the robotic thumb more like a natural finger.",
+        "id": "1yrxo2v",
+        "author": "Phylogenix",
+        "title": "Researchers found that blocking autophagy in pancreatic cancer cells forces them to scavenge external nutrients, making them more vulnerable to chemotherapy. Combining autophagy inhibitors with existing chemotherapy drugs suppressed tumor growth more effectively than either treatment alone in mice.",
         "content": "",
-        "upvotes": 604,
-        "comments": 28,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/nv-Cj-5f0ryl4MPkCUxKS6YO2AIx6q6tZdGrsFvAAy4.png?auto=webp&amp;s=675c1777bcd93e98db2d41da8b282a614c6614d2"
-        },
-        "permalink": "/r/science/comments/1yrjbxr/blindfolded_volunteers_could_distinguish_textures/"
-    },
-    {
-        "id": "1yr9olh",
-        "author": "Wagamaga",
-        "title": "Research found a 5-minute chat with GPT-4o led 29% of 1,730 U.S participants to abandon false political beliefs, like 2020 voter fraud . While the AI reduced overall certainty across all groups, it was most persuasive when participants believed they were talking to a human expert.",
-        "content": "",
-        "upvotes": 1631,
-        "comments": 160,
+        "upvotes": 109,
+        "comments": 1,
         "media": null,
-        "permalink": "/r/science/comments/1yr9olh/research_found_a_5minute_chat_with_gpt4o_led_29/"
+        "permalink": "/r/science/comments/1yrxo2v/researchers_found_that_blocking_autophagy_in/"
     },
     {
         "id": "1yru6mb",
         "author": "Rootmap",
         "title": "A new study found that white-tailed deer glow under UV light, especially on their tails during autumn, which scientists think helps them find mates and follow each other in the dark.",
         "content": "",
-        "upvotes": 55,
-        "comments": 4,
+        "upvotes": 159,
+        "comments": 8,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/ARooykEa82u75O8PFky_MhH5M2cYC4Fvxz_04J8nv1E.png?auto=webp&amp;s=a5052864da1e31a9f2f724fb1f3acc99b85288e4"
@@ -114,35 +137,12 @@
         "permalink": "/r/science/comments/1yru6mb/a_new_study_found_that_whitetailed_deer_glow/"
     },
     {
-        "id": "1yr49bj",
-        "author": "Rootmap",
-        "title": "People experiencing both chronic insomnia and generalized anxiety show structural changes in their brain's peripheral white matter pathways, rather than its central core, which directly correlate with poorer sleep quality and heightened hyperarousal.",
-        "content": "",
-        "upvotes": 2247,
-        "comments": 81,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/XNhzrwHEuIw1udlstWcXoj-ZvD0qcadr0J8l9kh-ODY.jpeg?auto=webp&amp;s=5d1b7548b7a21b9f72d57d49d62b7ad58d71316e"
-        },
-        "permalink": "/r/science/comments/1yr49bj/people_experiencing_both_chronic_insomnia_and/"
-    },
-    {
-        "id": "1yrp1ks",
-        "author": "UniOfManchester",
-        "title": "Microplastics transferred from sea turtles to their eggs, find scientists",
-        "content": "",
-        "upvotes": 67,
-        "comments": 4,
-        "media": null,
-        "permalink": "/r/science/comments/1yrp1ks/microplastics_transferred_from_sea_turtles_to/"
-    },
-    {
         "id": "1yruwcv",
         "author": "pubpophealth",
         "title": "Cancer survivors with diabetes who kept their diabetes prescriptions filled had a 32% lower rate of death than those who did not. Those who took a Medicare-covered class on managing diabetes had higher odds of keeping them filled.",
         "content": "",
-        "upvotes": 26,
-        "comments": 2,
+        "upvotes": 121,
+        "comments": 4,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/mr6F74y6hGxwM3lfO6W6blS7ISUj3rH88F5sLnXlnOw.jpeg?auto=webp&amp;s=93d6166e5e5e0812da4fb85088ff3cc4f63948eb"
@@ -150,11 +150,93 @@
         "permalink": "/r/science/comments/1yruwcv/cancer_survivors_with_diabetes_who_kept_their/"
     },
     {
+        "id": "1yrjbxr",
+        "author": "Reasonable_Pool9463",
+        "title": "Blindfolded volunteers could distinguish textures through an extra robotic thumb that had no touch sensors and was completely unpowered. After just seven days of training, brain scans showed that the brain processed the robotic thumb more like a natural finger.",
+        "content": "",
+        "upvotes": 899,
+        "comments": 40,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/nv-Cj-5f0ryl4MPkCUxKS6YO2AIx6q6tZdGrsFvAAy4.png?auto=webp&amp;s=675c1777bcd93e98db2d41da8b282a614c6614d2"
+        },
+        "permalink": "/r/science/comments/1yrjbxr/blindfolded_volunteers_could_distinguish_textures/"
+    },
+    {
+        "id": "1yrwswd",
+        "author": "HeinieKaboobler",
+        "title": "A 7.5-inch Maya wall text from 781 CE packs six sky cycles tracking Venus and Mars into nine glyphs, crediting \u201cWhite-chested Fox,\u201d the only known Classic Maya astronomer named for a formula",
+        "content": "",
+        "upvotes": 89,
+        "comments": 1,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/BSKUdz8PuiJ3owAJI5aU15V3RyHVHyaOEWxeDzmstLs.jpeg?auto=webp&amp;s=564cbc8c2ad563701a4e301d0f7c581d372f4035"
+        },
+        "permalink": "/r/science/comments/1yrwswd/a_75inch_maya_wall_text_from_781_ce_packs_six_sky/"
+    },
+    {
+        "id": "1yry9cg",
+        "author": "Hrmbee",
+        "title": "New research helps explain the relationship between music and pain | Perceived pleasantness mediates the effects of high-arousal and emotionally complex music on pain",
+        "content": "",
+        "upvotes": 63,
+        "comments": 2,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/1tS41_y27pDmSsQn8nVEe431RmoqeBNzTr08qYFBIlk.jpeg?auto=webp&amp;s=f9b0b0776365995d981a0161c4eee250f38af47f"
+        },
+        "permalink": "/r/science/comments/1yry9cg/new_research_helps_explain_the_relationship/"
+    },
+    {
+        "id": "1yr9olh",
+        "author": "Wagamaga",
+        "title": "Research found a 5-minute chat with GPT-4o led 29% of 1,730 U.S participants to abandon false political beliefs, like 2020 voter fraud . While the AI reduced overall certainty across all groups, it was most persuasive when participants believed they were talking to a human expert.",
+        "content": "",
+        "upvotes": 1738,
+        "comments": 170,
+        "media": null,
+        "permalink": "/r/science/comments/1yr9olh/research_found_a_5minute_chat_with_gpt4o_led_29/"
+    },
+    {
+        "id": "1yrw153",
+        "author": "AgingUS",
+        "title": "The challenges of extending human lifespan beyond the biological clock",
+        "content": "",
+        "upvotes": 47,
+        "comments": 27,
+        "media": null,
+        "permalink": "/r/science/comments/1yrw153/the_challenges_of_extending_human_lifespan_beyond/"
+    },
+    {
+        "id": "1yrp1ks",
+        "author": "UniOfManchester",
+        "title": "Microplastics transferred from sea turtles to their eggs, find scientists",
+        "content": "",
+        "upvotes": 106,
+        "comments": 6,
+        "media": null,
+        "permalink": "/r/science/comments/1yrp1ks/microplastics_transferred_from_sea_turtles_to/"
+    },
+    {
+        "id": "1yr49bj",
+        "author": "Rootmap",
+        "title": "People experiencing both chronic insomnia and generalized anxiety show structural changes in their brain's peripheral white matter pathways, rather than its central core, which directly correlate with poorer sleep quality and heightened hyperarousal.",
+        "content": "",
+        "upvotes": 2402,
+        "comments": 83,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/XNhzrwHEuIw1udlstWcXoj-ZvD0qcadr0J8l9kh-ODY.jpeg?auto=webp&amp;s=5d1b7548b7a21b9f72d57d49d62b7ad58d71316e"
+        },
+        "permalink": "/r/science/comments/1yr49bj/people_experiencing_both_chronic_insomnia_and/"
+    },
+    {
         "id": "1yribrl",
         "author": "BitSizeBrain",
         "title": "Sibling conflict and aggression show stronger associations with mental health problems than positive sibling interactions in a meta-analysis of 79,048 participants",
         "content": "",
-        "upvotes": 206,
+        "upvotes": 239,
         "comments": 6,
         "media": {
             "type": "image",
@@ -163,21 +245,24 @@
         "permalink": "/r/science/comments/1yribrl/sibling_conflict_and_aggression_show_stronger/"
     },
     {
-        "id": "1yr64eu",
-        "author": "pubpophealth",
-        "title": "Older women in the US were more likely than older men to have a chronic pain diagnosis (83% vs. 72%), while men more often reported frequent pain that had not been diagnosed (6% vs. 4%)",
+        "id": "1ys1hy5",
+        "author": "avogadros_number",
+        "title": "Unintended numerical mixing in climate models can amplify projected Atlantic current slowdown",
         "content": "",
-        "upvotes": 703,
-        "comments": 91,
-        "media": null,
-        "permalink": "/r/science/comments/1yr64eu/older_women_in_the_us_were_more_likely_than_older/"
+        "upvotes": 9,
+        "comments": 3,
+        "media": {
+            "type": "image",
+            "url": "https://external-preview.redd.it/vx9P72JTDHUrppv7fWsSvk14q29K_Egf0jCwADYZOwY.jpeg?auto=webp&amp;s=d527da0d1141dbbe50644c7cd7d442bf24582e52"
+        },
+        "permalink": "/r/science/comments/1ys1hy5/unintended_numerical_mixing_in_climate_models_can/"
     },
     {
         "id": "1yrioyb",
         "author": "Macchanoco",
         "title": "Activation of the vitamin A\u2013retinoic acid signaling pathway enhances memory formation",
         "content": "",
-        "upvotes": 117,
+        "upvotes": 134,
         "comments": 13,
         "media": {
             "type": "image",
@@ -186,12 +271,22 @@
         "permalink": "/r/science/comments/1yrioyb/activation_of_the_vitamin_aretinoic_acid/"
     },
     {
+        "id": "1yr64eu",
+        "author": "pubpophealth",
+        "title": "Older women in the US were more likely than older men to have a chronic pain diagnosis (83% vs. 72%), while men more often reported frequent pain that had not been diagnosed (6% vs. 4%)",
+        "content": "",
+        "upvotes": 732,
+        "comments": 99,
+        "media": null,
+        "permalink": "/r/science/comments/1yr64eu/older_women_in_the_us_were_more_likely_than_older/"
+    },
+    {
         "id": "1yrclez",
         "author": "Lovingsoul08",
         "title": "Present-focused therapy versus trauma-focused therapy in PTSD and/or addiction. The trial that challenges the notion that one must relive the past in order to heal, and which is currently dividing the field of contemporary clinical psychology.",
         "content": "",
-        "upvotes": 252,
-        "comments": 18,
+        "upvotes": 285,
+        "comments": 23,
         "media": null,
         "permalink": "/r/science/comments/1yrclez/presentfocused_therapy_versus_traumafocused/"
     },
@@ -200,7 +295,7 @@
         "author": "mvea",
         "title": "Scientists have found a way to make recyclable plastic using carbon dioxide as an ingredient, tackling two critical environmental problems in one go. Chemists in Japan have found a way to produce it at room temperatures, under atmospheric pressure and without a catalyst.",
         "content": "",
-        "upvotes": 4585,
+        "upvotes": 4635,
         "comments": 112,
         "media": {
             "type": "image",
@@ -209,31 +304,31 @@
         "permalink": "/r/science/comments/1yqrcgs/scientists_have_found_a_way_to_make_recyclable/"
     },
     {
-        "id": "1yr4340",
-        "author": "sr_local",
-        "title": "New insights into why the smallest plastic particles (microplastics and nanoplastics) may be the most harmful to human health: smaller fragments caused greater damage to red blood cell membranes and increased oxidative stress in human intestinal cells in laboratory experiments",
-        "content": "",
-        "upvotes": 417,
-        "comments": 22,
-        "media": null,
-        "permalink": "/r/science/comments/1yr4340/new_insights_into_why_the_smallest_plastic/"
-    },
-    {
         "id": "1yrs86w",
         "author": "JIntegrAgri",
         "title": "Researchers reviewed soybean science and production in China: A decade of progress and future prospects",
         "content": "",
-        "upvotes": 11,
+        "upvotes": 10,
         "comments": 1,
         "media": null,
         "permalink": "/r/science/comments/1yrs86w/researchers_reviewed_soybean_science_and/"
+    },
+    {
+        "id": "1yr4340",
+        "author": "sr_local",
+        "title": "New insights into why the smallest plastic particles (microplastics and nanoplastics) may be the most harmful to human health: smaller fragments caused greater damage to red blood cell membranes and increased oxidative stress in human intestinal cells in laboratory experiments",
+        "content": "",
+        "upvotes": 434,
+        "comments": 24,
+        "media": null,
+        "permalink": "/r/science/comments/1yr4340/new_insights_into_why_the_smallest_plastic/"
     },
     {
         "id": "1yrfqwu",
         "author": "chromoscience",
         "title": "Underwater recordings reveal that an unidentified fish chorus appeared farther north along California during a marine heat wave and persisted for several years.",
         "content": "",
-        "upvotes": 74,
+        "upvotes": 79,
         "comments": 1,
         "media": null,
         "permalink": "/r/science/comments/1yrfqwu/underwater_recordings_reveal_that_an_unidentified/"
@@ -243,7 +338,7 @@
         "author": "pubpophealth",
         "title": "A handheld light probe identified 55 of 65 brain tumor sites that did not visibly glow with the fluorescent drug surgeons use to spot tumor tissue, in a study of 33 patients with glioma",
         "content": "",
-        "upvotes": 315,
+        "upvotes": 325,
         "comments": 1,
         "media": null,
         "permalink": "/r/science/comments/1yr4fqs/a_handheld_light_probe_identified_55_of_65_brain/"
@@ -253,104 +348,12 @@
         "author": "Lovingsoul08",
         "title": "The link between adverse childhood experiences and arthritis: a study of more than 8,000 Canadian adults sheds light on the pain that has been silenced for years.",
         "content": "",
-        "upvotes": 88,
+        "upvotes": 95,
         "comments": 1,
         "media": {
             "type": "image",
             "url": "https://external-preview.redd.it/WYkkxmoSTnfvFNONn8uK9uqnO6jkfjM85pr9NPChyjM.png?auto=webp&amp;s=df277611476b54436300643f7933daeab84332a9"
         },
         "permalink": "/r/science/comments/1yrdhbv/the_link_between_adverse_childhood_experiences/"
-    },
-    {
-        "id": "1yrikz9",
-        "author": "Macchanoco",
-        "title": "Imprinting Macroscopic Orbital Angular Momentum onto the Superconducting Higgs Mode Using a Terahertz Vortex Beam",
-        "content": "",
-        "upvotes": 41,
-        "comments": 18,
-        "media": null,
-        "permalink": "/r/science/comments/1yrikz9/imprinting_macroscopic_orbital_angular_momentum/"
-    },
-    {
-        "id": "1yrw40j",
-        "author": "FreeHugs23",
-        "title": "Feeling understood drives romantic commitment more than general happiness. Feeling understood is associated with higher commitment than general happiness is, and the overall link between these feelings and commitment is strongest in newer relationships.",
-        "content": "",
-        "upvotes": 3,
-        "comments": 2,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/TL5AUR-relA2I9D2kULJgh7-ZPgFH3ZlCbCaS6JskLg.jpeg?auto=webp&amp;s=0e73127f7be019d37f27ff2f1517532dad5ed7a6"
-        },
-        "permalink": "/r/science/comments/1yrw40j/feeling_understood_drives_romantic_commitment/"
-    },
-    {
-        "id": "1yqkip3",
-        "author": "JohnHammond94",
-        "title": "Your voice may reveal how fast your brain and body are aging: Analyzing speech from nearly 3,000 people, researchers found that individuals whose speech patterns appeared older than their actual age also showed signs of accelerated aging and poorer cognitive function.",
-        "content": "",
-        "upvotes": 4778,
-        "comments": 101,
-        "media": null,
-        "permalink": "/r/science/comments/1yqkip3/your_voice_may_reveal_how_fast_your_brain_and/"
-    },
-    {
-        "id": "1yrw153",
-        "author": "AgingUS",
-        "title": "The challenges of extending human lifespan beyond the biological clock",
-        "content": "",
-        "upvotes": 2,
-        "comments": 1,
-        "media": null,
-        "permalink": "/r/science/comments/1yrw153/the_challenges_of_extending_human_lifespan_beyond/"
-    },
-    {
-        "id": "1yqfck8",
-        "author": "Wagamaga",
-        "title": "Physicists tracked thousands of commuters around a single Dutch train station bench for 60 days and discovered that waiting crowds arrange themselves just like interacting particles\u2014allowing mathematical models from statistical mechanics to accurately predict personal space and public seating choice",
-        "content": "",
-        "upvotes": 3136,
-        "comments": 40,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/tFuWccFaEG6QC3LGJokX2evLgn5IST8ofs2n1vgcZ7g.jpeg?auto=webp&amp;s=b571520c794fc93648f483b6d33b93119142e3d9"
-        },
-        "permalink": "/r/science/comments/1yqfck8/physicists_tracked_thousands_of_commuters_around/"
-    },
-    {
-        "id": "1yro6wc",
-        "author": "JIntegrAgri",
-        "title": "Review | Integrative evolution of tomato breeding: From conventional selection to genome editing and intelligent breeding systems",
-        "content": "",
-        "upvotes": 1,
-        "comments": 2,
-        "media": null,
-        "permalink": "/r/science/comments/1yro6wc/review_integrative_evolution_of_tomato_breeding/"
-    },
-    {
-        "id": "1yq6fau",
-        "author": "mvea",
-        "title": "Iguanas carry a protein that cut dengue virus copying in human cells by up to 99.99%. It also slowed yellow fever and West Nile. It seems to target the shell around the virus, which could one day lead to new antiviral drugs.",
-        "content": "",
-        "upvotes": 5756,
-        "comments": 69,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/IBaf4incI4FsdXExrCfuDQJnEbr0ymrGvbgRaL1-KGo.jpeg?auto=webp&amp;s=86e4cc23d7ccd5df920f3ebaebe5db19eb182f0a"
-        },
-        "permalink": "/r/science/comments/1yq6fau/iguanas_carry_a_protein_that_cut_dengue_virus/"
-    },
-    {
-        "id": "1yqigxd",
-        "author": "FreeHugs23",
-        "title": "Your Dog May Have More in Common With You Than You Realize. Recruiting nearly 1,100 retrievers, study found dogs and humans share a set of genes that influence boldness and social behaviors.",
-        "content": "",
-        "upvotes": 1129,
-        "comments": 14,
-        "media": {
-            "type": "image",
-            "url": "https://external-preview.redd.it/CX6XPvxRn4xzyQN-HL7My1U6vvKCxcDXkW9BWjQDYnI.png?auto=webp&amp;s=6063993bc45612fdec1eac980fec59ff62b4ec14"
-        },
-        "permalink": "/r/science/comments/1yqigxd/your_dog_may_have_more_in_common_with_you_than/"
     }
 ]
